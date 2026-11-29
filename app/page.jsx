@@ -22,7 +22,7 @@ export default function Page_Home() {
 			<main className={globalWrapperFixedWidth}>
 				<HomeIntro movieCount={DataForMoviesList.length} clubPageCount={clubPageCount} />
 				<HomeSpotlight />
-				<div className="flex w-full gap-12 pb-4 max-lg:flex-col max-lg:gap-10 lg:gap-20 lg:pb-14 xl:gap-24 xl:pb-16 2xl:gap-32">
+				<div className="flex w-full pb-4 max-lg:flex-col gap-10 lg:pb-14 xl:pb-16">
 					<HomeProjects />
 					<HomeResources />
 					<div className="w-full lg:hidden">

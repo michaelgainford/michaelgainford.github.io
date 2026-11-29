@@ -19,45 +19,35 @@ export default function Component_ProjectsGrid() {
 				>
 					<div className="h-1 w-full bg-linear-to-r from-white/0 via-white/10 to-white/0" />
 					<div className="flex flex-1 flex-col p-5 sm:p-6 xl:p-7">
-						<div className="flex items-start justify-between gap-4">
-							<div className={`inline-flex items-center gap-2 rounded-full border border-slate-700/80 bg-slate-900/80 px-3 py-1 text-xxs uppercase tracking-em-28 text-slate-400 ${project.projectStatus.archived ? "opacity-80" : ""}`}>
-								<span className={`h-2 w-2 rounded-full ${project.color}`} />
-								<span>{project.category}</span>
-							</div>
-							{project.projectStatus.archived ? (
-								<span className="rounded-full border border-slate-700/80 bg-slate-900/80 px-3 py-1 text-xxs uppercase tracking-em-28 text-slate-500">
-									Archived
-								</span>
-							) : null}
-						</div>
-
-						<div className="flex flex-1 items-center gap-5 py-6 sm:flex-col sm:justify-center sm:py-10 sm:text-center">
-							<div className={`flex h-16 w-16 xl:size-32 shrink-0 items-center justify-center rounded-[1.4rem] border border-slate-800 bg-slate-900/80 transition duration-300 group-hover:border-slate-700 sm:h-20 sm:w-20 ${project.color}`}>
+						<div className="flex flex-1 items-center gap-5 pb-6 sm:flex-col sm:justify-center sm:py-10 sm:text-center">
+							<div className={`flex h-16 w-16 xl:size-32 shrink-0 items-center justify-center rounded-[1.4rem] border border-slate-800 bg-slate-900/80 transition duration-300 group-hover:border-slate-700 sm:h-20 sm:w-20 ${project.projectsCard?.iconColour ?? project.color}`}>
 								<project.icon
 									fill="currentColor"
-									classes="h-9 w-auto fill-current transition duration-300 group-hover:scale-105 sm:h-12 lg:h-16"
+									classes={`h-9 w-auto fill-current transition duration-300 group-hover:scale-105 sm:h-12 ${project.projectsCard?.desktopIconHeight ?? "lg:h-11"}`}
 								/>
 							</div>
 							<div className="min-w-0 space-y-3">
-								<h2 className="text-lg font-medium tracking-em-16 text-slate-100 sm:text-xl">
+								<h2 className="text-xl font-medium tracking-em-8 text-slate-100 sm:text-xl">
 									{project.name}
 								</h2>
-								<p className="mx-auto hidden max-w-[24ch] text-sm leading-7 tracking-wide text-slate-400 sm:line-clamp-3 sm:text-sm-plus">
-									{project.description}
-								</p>
 							</div>
 						</div>
 
-						<details className="group/details mb-4 sm:hidden">
+						<details className="group/details border-t border-slate-800/80 pt-4 sm:hidden">
 							<summary className="cursor-pointer text-xxs-plus uppercase tracking-em-28 text-slate-400">
-								<span className="group-open/details:hidden">Read more</span>
-								<span className="hidden group-open/details:inline">Read less</span>
+								<span className="group-open/details:hidden pl-1">Read more</span>
+								<span className="hidden group-open/details:inline pl-1">Read less</span>
 								<span className="sr-only"> about {project.name}</span>
 							</summary>
 							<p className="mt-3 text-sm leading-7 tracking-wide text-slate-400">{project.description}</p>
+							<Link href={project.href} className={`mt-4 inline-flex min-h-11 items-center gap-3 rounded-full border border-slate-800 bg-slate-900/80 px-4 text-xxs-plus uppercase tracking-em-28 transition-colors duration-300 hover:border-current hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-200 ${project.projectsCard?.iconColour ?? project.color}`}>
+								<span className="text-slate-200">Open Project</span>
+								<span className="sr-only">: {project.name}</span>
+								<span aria-hidden="true" className="text-slate-200">→</span>
+							</Link>
 						</details>
 
-						<Link href={project.href} className="flex items-center justify-between gap-4 border-t border-slate-800/80 pt-4 text-xxs-plus uppercase tracking-em-28 text-slate-500 sm:after:absolute sm:after:inset-0">
+						<Link href={project.href} className="hidden items-center justify-between gap-4 border-t border-slate-800/80 pt-4 text-xxs-plus uppercase tracking-em-28 text-slate-500 sm:flex sm:after:absolute sm:after:inset-0">
 							<span>Open Project</span>
 							<span className="sr-only">: {project.name}</span>
 							<span className="text-slate-400 transition duration-300 group-hover:text-slate-200">→</span>

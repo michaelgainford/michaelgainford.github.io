@@ -54,8 +54,9 @@ export function HomeSnapshot({ movieCount, clubPageCount }) {
 			</p>
 			<div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:flex-1 lg:auto-rows-fr lg:grid-cols-2">
 				{snapshotItems.map((item) => (
-					<Link key={item.label} href={item.href} className="rounded-lg border border-slate-800 bg-slate-900/80 p-3 sm:rounded-xl sm:p-4 transition-colors hover:border-amber-500/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 lg:grid lg:grid-rows-2 gap-y-2">
+					<Link key={item.label} href={item.href} className="rounded-lg border border-slate-800 bg-slate-900/80 p-3 sm:rounded-xl sm:p-4 transition-colors hover:border-amber-500/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 lg:grid lg:grid-rows-[1fr_auto_1fr] gap-y-2">
 						<p className="text-2xl text-slate-100 sm:text-3xl lg:flex lg:items-end lg:text-4xl leading-none text-center justify-center">{item.value}</p>
+						<span aria-hidden="true" className="mx-auto my-3 block h-[3px] w-4 max-w-full rounded-full bg-slate-700 lg:my-1" />
 						<p className="mt-1 text-micro uppercase tracking-em-12 text-slate-500 sm:text-xs sm:tracking-em-20 lg:mt-0 lg:flex lg:items-start justify-center text-center">
 							{item.label}
 						</p>
@@ -68,7 +69,7 @@ export function HomeSnapshot({ movieCount, clubPageCount }) {
 
 export default function Component_HomePageIntro({ movieCount, clubPageCount }) {
 	return (
-		<section className="relative w-full pt-4 pb-6 lg:pt-14 lg:pb-14 xl:pt-16 xl:pb-16">
+		<section className="relative w-full pb-6 xl:pb-16">
 			<div className="absolute inset-x-0 top-4 -z-10 h-48 rounded-4xl bg-linear-to-r from-amber-500/10 via-transparent to-sky-500/10 blur-3xl" />
 			<div className="grid items-stretch gap-10 lg:grid-cols-[minmax(0,1.6fr)_minmax(320px,0.9fr)] lg:gap-6 xl:gap-8">
 				<div className="relative mb-4 overflow-hidden rounded-xl border border-slate-800 bg-linear-to-br from-slate-950 via-slate-900 to-slate-950 p-5 sm:mb-0 sm:rounded-3xl sm:p-8 xl:p-10">
