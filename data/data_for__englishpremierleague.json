@@ -13,6 +13,7 @@
 					"clubNickname": "The Gunners",
 					"clubFounded": 1886,
 					"clubManager": "Mikel Arteta",
+					"clubManagerSince": 2019,
 					"clubBlurb": "Arsenal Football Club is a professional football club based in Islington, London, England that plays in the Premier League, the top flight of English football. The club has won 13 league titles, a record 14 FA Cups, two League Cups, 16 FA Community Shields, the League Centenary Trophy, one European Cup Winners' Cup, and one Inter-Cities Fairs Cup."
 				}
 			],
@@ -83,6 +84,7 @@
 					"clubNickname": "The Villans",
 					"clubFounded": 1874,
 					"clubManager": "Unai Emery",
+					"clubManagerSince": 2022,
 					"clubBlurb": "Aston Villa Football Club is a professional football club based in Aston, Birmingham, England. The team play in the Premier League, the top tier of English football. Founded in 1874, they have played at their home ground, Villa Park, since 1897. Aston Villa were one of the founding members of the Football League in 1888 and the Premier League in 1992. They have won the First Division seven times, the FA Cup seven times, the League Cup five times, the European Cup once, and the European Super Cup once."
 				}
 			],
@@ -97,7 +99,7 @@
 			],
 			"leaguePerformanceDetails": [
 				{
-					"biggestWin": "7-1 vs Everton (1982)",
+					"biggestWin": "7-1 vs Wimbledon (1995)",
 					"biggestLoss": "1-8 vs Chelsea (2012)"
 				}
 			],
@@ -1982,7 +1984,7 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 74879,
-					"stadiumOpened": null
+					"stadiumOpened": 1910
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -3823,7 +3825,7 @@
 			"playerApps": 288,
 			"playerGoals": 127,
 			"playerLastGoalFor": "Charlton Athletic",
-			"playerLastGoalOpponent": "Middlebrough",
+			"playerLastGoalOpponent": "Middlesbrough",
 			"playerLastGoalDate": "2007-01-13",
 			"playerCurrent": false,
 			"updated": "2024-12-01"
@@ -4159,13 +4161,13 @@
 			"playerClubs": [
 				"Manchester City (121)"
 			],
-			"playerApps": 142,
-			"playerGoals": 121,
+			"playerApps": 144,
+			"playerGoals": 122,
 			"playerLastGoalFor": "Manchester City",
-			"playerLastGoalOpponent": "Aston Villa",
-			"playerLastGoalDate": "2026-10-24",
+			"playerLastGoalOpponent": "Arsenal",
+			"playerLastGoalDate": "2026-11-29",
 			"playerCurrent": true,
-			"updated": "2026-11-08"
+			"updated": "2026-11-29"
 		}
 	]
 }

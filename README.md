@@ -93,7 +93,6 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
   - **[STYLE GUIDE](https://michaelgainford.dev/general/site-style-guide)**: A page that contains a style guide for the site.
 - **[PROJECTS](https://michaelgainford.dev/projects)**: A list of projects that I have worked on.
   - **[WORLD CUP 2026](https://michaelgainford.dev/projects/football/competitions/world-cup-2026)**: A project hub for the 2026 FIFA World Cup with confirmed hosts and qualifier placeholders ready to be replaced as teams qualify.
-  - **[EVERTON](https://michaelgainford.dev/projects/football/everton)**: A project dedicated to Everton Football Club.
   - **[FORTNITE](https://michaelgainford.dev/projects/gaming/fortnite)**: A project dedicated to the popular video game Fortnite.
   - **[JOKES](https://michaelgainford.dev/projects/jokes)**: A project that displays random jokes.
   - **[MOVIES](https://michaelgainford.dev/projects/movies-database)**: A project that displays information about movies either watched or to watch.

@@ -1,17 +1,20 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { featuredMovies, getAverageMigacriticScore, watchedMovies } from "@/variables/ProjectMovies";
 
 const ROTATION_INTERVAL = 6000;
+const SWIPE_THRESHOLD = 50;
 
 export default function Component_FeaturedMovieSpotlight() {
 	const [activeIndex, setActiveIndex] = useState(0);
 	const [isPaused, setIsPaused] = useState(false);
+	const [isTouching, setIsTouching] = useState(false);
+	const touchStart = useRef(null);
 
 	useEffect(() => {
-		if (featuredMovies.length <= 1 || isPaused) {
+		if (featuredMovies.length <= 1 || isPaused || isTouching) {
 			return undefined;
 		}
 
@@ -20,16 +23,50 @@ export default function Component_FeaturedMovieSpotlight() {
 		}, ROTATION_INTERVAL);
 
 		return () => window.clearInterval(intervalId);
-	}, [isPaused]);
+	}, [isPaused, isTouching]);
+
+	const handleTouchStart = (event) => {
+		if (event.touches.length !== 1) {
+			touchStart.current = null;
+			return;
+		}
+
+		const touch = event.touches[0];
+		touchStart.current = { id: touch.identifier, x: touch.clientX, y: touch.clientY };
+		setIsTouching(true);
+	};
+
+	const handleTouchEnd = (event) => {
+		const start = touchStart.current;
+		if (event.touches.length === 0) setIsTouching(false);
+		touchStart.current = null;
+		if (!start || event.touches.length > 0 || featuredMovies.length <= 1) return;
+
+		const touch = Array.from(event.changedTouches).find((item) => item.identifier === start.id);
+		if (!touch) return;
+
+		const deltaX = touch.clientX - start.x;
+		const deltaY = touch.clientY - start.y;
+		if (Math.abs(deltaX) < SWIPE_THRESHOLD || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+
+		const direction = deltaX < 0 ? 1 : -1;
+		setActiveIndex((index) => (index + direction + featuredMovies.length) % featuredMovies.length);
+	};
 
 	const featuredMovie = featuredMovies[activeIndex] ?? watchedMovies[0];
 	const featuredMovieScore = getAverageMigacriticScore(featuredMovie);
 
 	return (
 		<div
-			className="grid grid-cols-1 overflow-hidden rounded-2xl border border-slate-800/80 bg-slate-950/70 shadow-card-xl lg:order-first lg:grid-cols-[200px_minmax(0,1fr)]"
+			className="grid touch-pan-y touch-pinch-zoom grid-cols-1 overflow-hidden rounded-2xl border border-slate-800/80 bg-slate-950/70 shadow-card-xl lg:order-first lg:grid-cols-[200px_minmax(0,1fr)]"
 			onMouseEnter={() => setIsPaused(true)}
 			onMouseLeave={() => setIsPaused(false)}
+			onTouchStart={handleTouchStart}
+			onTouchEnd={handleTouchEnd}
+			onTouchCancel={() => {
+				touchStart.current = null;
+				setIsTouching(false);
+			}}
 		>
 			<div className="relative mx-auto w-full max-w-50 aspect-2/3 bg-black lg:mx-0">
 				<Image
@@ -57,6 +94,9 @@ export default function Component_FeaturedMovieSpotlight() {
 					<p className="mt-4 max-w-[70ch] text-sm leading-7 text-slate-300 lg:text-base">{featuredMovie.description}</p>
 				</div>
 				<div className="flex justify-end max-sm:justify-center">
+					{featuredMovies.length > 1 && (
+						<p className="mr-3 text-xxs uppercase tracking-em-16 text-slate-400 sm:hidden">Swipe to explore</p>
+					)}
 					<div className="flex items-center gap-2">
 						{featuredMovies.map((movie, index) => (
 							<button

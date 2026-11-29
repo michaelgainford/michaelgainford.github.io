@@ -21,6 +21,7 @@ import Icon_Quote from "@/components/icons/IconQuote";
 {/********************************
   PROJECTS
 *********************************/}
+// Desktop icon heights compensate for whitespace within each SVG viewBox.
 const dataForAllProjects = [
   {
     name: "Dev Resources",
@@ -42,7 +43,9 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-300"
+      textColour: "text-slate-300",
+      iconColour: "text-green-300",
+      desktopIconHeight: "lg:h-[50.3px]"
     }
   },
   {
@@ -69,27 +72,6 @@ const dataForAllProjects = [
     }
   },
   {
-    name: "Everton",
-    href: "/projects/football/everton",
-    icon: Icon_Football,
-    color: "text-slate-200",
-    bg: "bg-blue-900/90",
-    border: "border-blue-700",
-    divider: "divide-blue-500",
-    hover: "hover:bg-blue-700",
-    card_colour: "text-slate-300",
-    description: "A page dedicated to Everton Football Club",
-    category: "football",
-    projectStatus: {
-      underConstruction: false,
-      featuredProject: false,
-      archived: false
-    },
-    projectsCard: {
-      textColour: "text-slate-300"
-    }
-  },
-  {
     name: "Fortnite",
     href: "/projects/gaming/fortnite",
     icon: Icon_Gamepad,
@@ -107,7 +89,9 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-300"
+      textColour: "text-slate-300",
+      iconColour: "text-sky-300",
+      desktopIconHeight: "lg:h-[81.7px]"
     } 
   },
   {
@@ -130,7 +114,9 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-300"
+      textColour: "text-slate-300",
+      iconColour: "text-red-300",
+      desktopIconHeight: "lg:h-[45.4px]"
     }
   },
   {
@@ -153,7 +139,8 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-300"
+      textColour: "text-slate-300",
+      desktopIconHeight: "lg:h-[53px]"
     }
   },
   {
@@ -176,7 +163,8 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-green-100"
+      textColour: "text-green-100",
+      desktopIconHeight: "lg:h-[49.1px]"
     }
   },
   {
@@ -199,7 +187,8 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-amber-100"
+      textColour: "text-amber-100",
+      desktopIconHeight: "lg:h-[76.5px]"
     }
   },
   {
@@ -266,7 +255,9 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-300"
+      textColour: "text-slate-300",
+      iconColour: "text-sky-300",
+      desktopIconHeight: "lg:h-[80.3px]"
     }
   },
   {
@@ -287,7 +278,8 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-300"
+      textColour: "text-slate-300",
+      iconColour: "text-purple-300"
     }
   },
   {
@@ -308,7 +300,8 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-300"
+      textColour: "text-slate-300",
+      desktopIconHeight: "lg:h-[52.9px]"
     }
   },
   {
@@ -350,7 +343,8 @@ const dataForAllProjects = [
       archived: false
     },
     projectsCard: {
-      textColour: "text-slate-700"
+      textColour: "text-slate-700",
+      iconColour: "text-teal-300"
     }
   },
  /*  {

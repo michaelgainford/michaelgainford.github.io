@@ -7,6 +7,24 @@ import Prem100ClubDataJSON from "@/data/data_for__englishpremierleague.json";
 
 const topScorersData = Prem100ClubDataJSON.Top_Scorers;
 
+function LastGoalClub({ name }) {
+	const clubName = name === "AFC Bournemouth" ? "Bournemouth" : name;
+	const club = Prem100ClubDataJSON.Clubs.find(
+		(item) => item.teamName === clubName && item.displayPage === true
+	);
+
+	if (!club) return name;
+
+	return (
+		<Link
+			href={`/projects/football/competitions/english-premier-league/all-clubs/${club.clubLogoSlug}`}
+			className="underline underline-offset-2 transition-colors hover:no-underline hover:text-epl"
+		>
+			{name}
+		</Link>
+	);
+}
+
 const calculateDaysAgo = (date) => {
 	const today = new Date();
 	const lastGoalDate = new Date(date);
@@ -146,7 +164,7 @@ export default function Component_EPL100ClubScorerData() {
 										{isTied ? "=" : index + 1}
 									</span>
 									<span
-										className={`rounded-md px-2 py-1 text-xxs uppercase tracking-em-20 ${topScorer.playerCurrent ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-500"}`}
+										className={`rounded-md px-2 py-1 text-xxs uppercase tracking-em-12 ${topScorer.playerCurrent ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-500"}`}
 									>
 										{topScorer.playerCurrent ? "Active" : "Retired"}
 									</span>
@@ -162,24 +180,23 @@ export default function Component_EPL100ClubScorerData() {
 										src={playerImage}
 										alt={topScorer.playerName}
 										fill
+										loading={index < 5 ? "eager" : "lazy"}
 										sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 25vw"
 									/>
 								</div>
 							</div>
 
 							<div className="mt-4 grid grid-cols-3 gap-2 rounded-lg py-3 text-center">
-								<div>
-									<p className="text-xxs uppercase tracking-em-20 text-slate-500">Goals</p>
-									<p className="mt-1 text-xl lg:text-2xl font-bold text-epl">{topScorer.playerGoals}</p>
-								</div>
-								<div>
-									<p className="text-xxs uppercase tracking-em-20 text-slate-500">Apps</p>
-									<p className="mt-1 text-xl lg:text-2xl font-bold text-epl">{topScorer.playerApps}</p>
-								</div>
-								<div>
-									<p className="text-xxs uppercase tracking-em-20 text-slate-500">G/App</p>
-									<p className="mt-1 text-xl lg:text-2xl font-bold text-epl">{goalsPerGame}</p>
-								</div>
+								{[
+									{ label: "Goals", value: topScorer.playerGoals },
+									{ label: "Apps", value: topScorer.playerApps },
+									{ label: "G/App", value: goalsPerGame }
+								].map((stat) => (
+									<div key={stat.label}>
+										<p className="text-xxs uppercase tracking-em-20 text-slate-500">{stat.label}</p>
+										<p className="mt-1 text-xl  font-bold text-epl">{stat.value}</p>
+									</div>
+								))}
 							</div>
 
 							<details className="mt-4 rounded-lg border border-slate-200 bg-slate-50/60 p-3 group/details">
@@ -206,7 +223,7 @@ export default function Component_EPL100ClubScorerData() {
 
 								<div className="mt-4 border-t border-slate-200 pt-3 text-xs leading-relaxed text-slate-700">
 									<p>
-										Last goal: {topScorer.playerLastGoalFor} vs {topScorer.playerLastGoalOpponent} on {new Date(topScorer.playerLastGoalDate).toLocaleDateString("en-GB")}
+										Last goal: <LastGoalClub name={topScorer.playerLastGoalFor} /> vs <LastGoalClub name={topScorer.playerLastGoalOpponent} /> on {new Date(topScorer.playerLastGoalDate).toLocaleDateString("en-GB")}
 									</p>
 									<p className="mt-1 text-slate-500">
 										{daysSinceLastGoal === 0
