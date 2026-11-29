@@ -11,7 +11,7 @@ const sortedProjects = [...dataForAllProjects].sort((leftProject, rightProject) 
 
 export default function Component_ProjectsGrid() {
 	return (
-		<div className="relative grid w-full gap-5 pb-4 md:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:gap-7  xL;grid-cols-4 3xl:grid-cols-5">
+		<div className="relative grid w-full gap-5 pb-4 md:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:gap-7 xl:grid-cols-4 3xl:grid-cols-5">
 			{sortedProjects.map((project, index) => (
 				<article
 					key={index}
