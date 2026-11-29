@@ -164,7 +164,7 @@ export default function Component_EPL100ClubScorerData() {
 										{isTied ? "=" : index + 1}
 									</span>
 									<span
-										className={`rounded-md px-2 py-1 text-xxs uppercase tracking-em-20 ${topScorer.playerCurrent ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-500"}`}
+										className={`rounded-md px-2 py-1 text-xxs uppercase tracking-em-12 ${topScorer.playerCurrent ? "bg-emerald-100 text-emerald-700" : "bg-slate-100 text-slate-500"}`}
 									>
 										{topScorer.playerCurrent ? "Active" : "Retired"}
 									</span>
@@ -187,18 +187,16 @@ export default function Component_EPL100ClubScorerData() {
 							</div>
 
 							<div className="mt-4 grid grid-cols-3 gap-2 rounded-lg py-3 text-center">
-								<div>
-									<p className="text-xxs uppercase tracking-em-20 text-slate-500">Goals</p>
-									<p className="mt-1 text-xl lg:text-2xl font-bold text-epl">{topScorer.playerGoals}</p>
-								</div>
-								<div>
-									<p className="text-xxs uppercase tracking-em-20 text-slate-500">Apps</p>
-									<p className="mt-1 text-xl lg:text-2xl font-bold text-epl">{topScorer.playerApps}</p>
-								</div>
-								<div>
-									<p className="text-xxs uppercase tracking-em-20 text-slate-500">G/App</p>
-									<p className="mt-1 text-xl lg:text-2xl font-bold text-epl">{goalsPerGame}</p>
-								</div>
+								{[
+									{ label: "Goals", value: topScorer.playerGoals },
+									{ label: "Apps", value: topScorer.playerApps },
+									{ label: "G/App", value: goalsPerGame }
+								].map((stat) => (
+									<div key={stat.label}>
+										<p className="text-xxs uppercase tracking-em-20 text-slate-500">{stat.label}</p>
+										<p className="mt-1 text-xl  font-bold text-epl">{stat.value}</p>
+									</div>
+								))}
 							</div>
 
 							<details className="mt-4 rounded-lg border border-slate-200 bg-slate-50/60 p-3 group/details">
