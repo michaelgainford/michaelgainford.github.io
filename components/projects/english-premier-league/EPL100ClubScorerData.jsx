@@ -86,14 +86,6 @@ export default function Component_EPL100ClubScorerData() {
 		<div className="flex w-full flex-col gap-5 lg:gap-7">
 			<div className="flex w-full flex-col gap-4 rounded-2xl border border-epl-300/25 bg-white p-4 sm:p-5">
 				<div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
-					<div>
-						<p className="text-xxs uppercase tracking-em-28 text-epl-500/70">
-							Browse Players
-						</p>
-						<p className="mt-2 text-sm text-epl-500/80 sm:text-base">
-							Use filters to focus on active players, retired legends, or compare output by apps and goal rate.
-						</p>
-					</div>
 					<p className="text-sm font-medium text-epl-500/80">
 						Showing {filteredAndSortedScorers.length} players
 					</p>
@@ -170,7 +162,7 @@ export default function Component_EPL100ClubScorerData() {
 									</span>
 								</div>
 
-								<h3 className="min-w-0 truncate text-lg leading-tight font-bold uppercase tracking-wide text-epl sm:text-xl">
+								<h3 className="min-w-0 truncate text-base leading-tight font-bold uppercase tracking-wide text-epl">
 									{topScorer.playerName}
 								</h3>
 
