@@ -19,6 +19,9 @@ export default function Component_MAGPLCardForCurrentSeason() {
 						href={`/projects/gaming/the-mag-premier-league/seasons/season-${currentSeason}`} 
 						text_colour="text-white"
 						title={`View Season ${currentSeason} Info`}
+						after=""
+						other_classes=""
+						target=""
 					/>
 				</div>
 			</div>

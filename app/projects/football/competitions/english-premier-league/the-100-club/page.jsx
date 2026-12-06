@@ -110,14 +110,14 @@ export default function Page_EnglishPremierLeague100Club() {
 					<div className="grid w-full grid-cols-2 gap-3 lg:grid-cols-4">
 						{stats.map((stat) => (
 							<div
-								className="rounded-xl border border-epl-300/25 bg-white p-4 text-center sm:p-5"
+								className="rounded-xl border border-epl bg-epl p-4 text-center text-white sm:p-5"
 								key={stat.label}
 							>
-								<p className="text-xxs uppercase tracking-em-28 text-epl-500/70">
+								<p className="text-xxs uppercase tracking-em-28">
 									{stat.label}
 								</p>
-								<p className="mt-2 text-2xl font-bold text-epl lg:text-3xl">{stat.value}</p>
-								<p className="mt-2 text-xs text-epl-500/70 lg:text-sm">{stat.helpText}</p>
+								<p className="mt-2 text-2xl font-bold lg:text-3xl">{stat.value}</p>
+								<p className="mt-2 text-xs lg:text-sm">{stat.helpText}</p>
 							</div>
 						))}
 					</div>

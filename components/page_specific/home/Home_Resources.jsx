@@ -39,7 +39,9 @@ export default function Component_FeaturedDevResources() {
 					hover_background_colour={`hover:bg-amber-500`}
 					text_colour={`text-current`}
 					hover_text_colour={`hover:text-slate-900`}
-					after={`after:content-['→'] after:ml-2`}
+					after=""
+					other_classes={``}
+					target={``}
 				/>
 			</div>
 		</div>

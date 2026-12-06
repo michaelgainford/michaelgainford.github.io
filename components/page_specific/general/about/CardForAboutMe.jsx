@@ -34,7 +34,9 @@ export default function Component_CardAboutMe() {
 					hover_background_colour="hover:bg-amber-500"
 					text_colour="text-current"
 					hover_text_colour="hover:text-slate-900 ml-0 mx-auto"
+					after=""
 					other_classes="max-md:w-full"
+					target=""
 				/>
 				<Button
 					href={urlForMyCredlyPage}
@@ -47,6 +49,7 @@ export default function Component_CardAboutMe() {
 					hover_background_colour="hover:bg-amber-500"
 					text_colour="text-current"
 					hover_text_colour="hover:text-slate-900 ml-0 mx-auto"
+					after=""
 					other_classes="max-md:w-full"
 				/>
 			</div>
