@@ -18,8 +18,8 @@ export default function Component_ProjectsGrid() {
 					className={`group relative flex h-full flex-col justify-between overflow-hidden rounded-[1.4rem] border border-slate-800 bg-linear-to-br from-slate-950/95 via-slate-950/88 to-slate-900/90 transition duration-300 hover:-translate-y-1 hover:border-slate-600/80 hover:bg-slate-900/95 sm:min-h-88 ${project.projectStatus.archived ? "opacity-50" : ""}`}
 				>
 					<div className="h-1 w-full bg-linear-to-r from-white/0 via-white/10 to-white/0" />
-					<div className="flex flex-1 flex-col p-5 sm:p-6 xl:p-7">
-						<div className="flex flex-1 items-center gap-5 pb-6 sm:flex-col sm:justify-center sm:py-10 sm:text-center">
+					<div className="flex flex-1 flex-col items-center justify-center gap-6 p-5 sm:p-6 xl:p-7">
+						<div className="flex flex-col items-center gap-5 sm:py-10 sm:text-center">
 							<div className={`flex h-16 w-16 xl:size-32 shrink-0 items-center justify-center rounded-[1.4rem] border border-slate-800 bg-slate-900/80 transition duration-300 group-hover:border-slate-700 sm:h-20 sm:w-20 ${project.projectsCard?.iconColour ?? project.color}`}>
 								<project.icon
 									fill="currentColor"
@@ -47,10 +47,10 @@ export default function Component_ProjectsGrid() {
 							</Link>
 						</details>
 
-						<Link href={project.href} className="hidden items-center justify-between gap-4 border-t border-slate-800/80 pt-4 text-xxs-plus uppercase tracking-em-28 text-slate-500 sm:flex sm:after:absolute sm:after:inset-0">
-							<span>Open Project</span>
+						<Link href={project.href} className={`inline-flex mx-auto min-h-11 items-center gap-3 rounded-full border border-slate-800 bg-slate-900/80 px-4 text-xxs-plus uppercase tracking-em-28 transition-colors duration-300 hover:border-current hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-200 ${project.projectsCard?.iconColour ?? project.color}`}>
+							<span className="text-slate-200">Open Project</span>
 							<span className="sr-only">: {project.name}</span>
-							<span className="text-slate-400 transition duration-300 group-hover:text-slate-200">→</span>
+							<span aria-hidden="true" className="text-slate-200">→</span>
 						</Link>
 					</div>
 				</article>
