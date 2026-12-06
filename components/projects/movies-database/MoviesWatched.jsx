@@ -45,6 +45,7 @@ export default function Component_MoviesWatched() {
 	const [selectedAgeRatings, setSelectedAgeRatings] = useState([]);
 	const [sortBy, setSortBy] = useState("title-asc");
 	const [failedImages, setFailedImages] = useState(new Set());
+	const [showAdvancedFilters, setShowAdvancedFilters] = useState(false);
 
 	const genres = useMemo(
 		() => ["All", ...new Set(watchedMovies.map((movie) => movie.genre).sort((a, b) => a.localeCompare(b)))],
@@ -126,16 +127,16 @@ export default function Component_MoviesWatched() {
 
 	return (
 		<section className="relative w-full max-w-full overflow-hidden rounded-xl bg-slate-950/70" id="watched-movies">
-			<div className="mb-5 flex flex-wrap items-center justify-between gap-4">
+			<div className="mb-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
 				<h2 className="text-sm font-semibold uppercase tracking-em-18 text-slate-200 lg:text-base">Watched Movies</h2>
-				<div className="flex flex-wrap gap-2 text-xxs uppercase tracking-wide text-slate-300">
+				<div className="flex flex-wrap gap-2 text-xxs uppercase tracking-wide text-slate-300 sm:justify-end">
 					<span className="rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1">Visible: {numberFormatter.format(filteredMovies.length)}</span>
-					<span className="rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1">Genres: {genres.length - 1}</span>
-					<span className="rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1">Avg: {averageDuration} mins</span>
+					<span className="hidden rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1 sm:inline-block">Genres: {genres.length - 1}</span>
+					<span className="hidden rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1 sm:inline-block">Avg: {averageDuration} mins</span>
 				</div>
 			</div>
 
-			<div className="mb-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+			<div className="mb-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
 				<input
 					type="text"
 					value={searchTerm}
@@ -191,33 +192,55 @@ export default function Component_MoviesWatched() {
 				</div>
 			</div>
 
-			<div className="mb-6 rounded-md border border-slate-700/80 bg-slate-950/80 p-3">
-				<div className="mb-2 flex items-center justify-between gap-3">
-					<p className="text-xxs uppercase tracking-em-14 text-slate-300">Age Rating Filter</p>
-					<button
-						type="button"
-						onClick={() => setSelectedAgeRatings([])}
-						className="rounded-md border border-slate-600/80 px-2 py-1 text-xxs uppercase tracking-wide text-slate-300 transition-all hover:border-slate-500 hover:text-slate-200"
+			<div className="mb-6">
+				<button
+					type="button"
+					onClick={() => setShowAdvancedFilters(!showAdvancedFilters)}
+					className="mb-3 flex w-full items-center justify-between rounded-md border border-slate-700/80 bg-slate-950/80 px-3 py-2 text-sm text-slate-100 transition-all hover:border-slate-500 lg:hidden"
+					aria-expanded={showAdvancedFilters}
+				>
+					<span className="font-medium uppercase tracking-em-14">Age Rating Filter</span>
+					<svg
+						className={`h-4 w-4 transition-transform ${showAdvancedFilters ? 'rotate-180' : ''}`}
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						strokeWidth="2"
+						strokeLinecap="round"
+						strokeLinejoin="round"
 					>
-						Clear
-					</button>
-				</div>
-				<div className="flex flex-wrap gap-2">
-					{ageRatings.map((rating) => {
-						const isSelected = selectedAgeRatings.includes(rating);
+						<polyline points="6 9 12 15 18 9" />
+					</svg>
+				</button>
 
-						return (
-							<label key={rating} className={`inline-flex cursor-pointer items-center gap-2 rounded-md border px-3 py-1.5 text-xs uppercase tracking-wide transition-all ${isSelected ? "border-slate-500 bg-slate-800/80 text-slate-100" : "border-slate-600/70 bg-slate-900/50 text-slate-300 hover:border-slate-500"}`}>
-								<input
-									type="checkbox"
-									checked={isSelected}
-									onChange={() => handleAgeRatingToggle(rating)}
-									className="h-3.5 w-3.5 accent-slate-300"
-								/>
-								<span>{rating}</span>
-							</label>
-						);
-					})}
+				<div className={`rounded-md border border-slate-700/80 bg-slate-950/80 p-3 ${showAdvancedFilters ? 'block' : 'hidden'} lg:block`}>
+					<div className="mb-2 flex items-center justify-between gap-3">
+						<p className="text-xxs uppercase tracking-em-14 text-slate-300">Age Rating Filter</p>
+						<button
+							type="button"
+							onClick={() => setSelectedAgeRatings([])}
+							className="rounded-md border border-slate-600/80 px-2 py-1 text-xxs uppercase tracking-wide text-slate-300 transition-all hover:border-slate-500 hover:text-slate-200"
+						>
+							Clear
+						</button>
+					</div>
+					<div className="flex flex-wrap gap-2">
+						{ageRatings.map((rating) => {
+							const isSelected = selectedAgeRatings.includes(rating);
+
+							return (
+								<label key={rating} className={`inline-flex cursor-pointer items-center gap-2 rounded-md border px-3 py-1.5 text-xs uppercase tracking-wide transition-all ${isSelected ? "border-slate-500 bg-slate-800/80 text-slate-100" : "border-slate-600/70 bg-slate-900/50 text-slate-300 hover:border-slate-500"}`}>
+									<input
+										type="checkbox"
+										checked={isSelected}
+										onChange={() => handleAgeRatingToggle(rating)}
+										className="h-3.5 w-3.5 accent-slate-300"
+									/>
+									<span>{rating}</span>
+								</label>
+							);
+						})}
+					</div>
 				</div>
 			</div>
 

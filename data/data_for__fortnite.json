@@ -495,11 +495,59 @@
 					"overall_season": 39,
 					"start_date": "2025-11-30",
 					"end_date": "2026-02-20",
-					"title": "To Be Announced",
-					"theme": "To Be Announced",
+					"title": "Pacific Break",
+					"theme": "West Coast",
 					"mobile_image": "c7-s1",
 					"desktop_image": "c7-s1"
-				}
+				},
+				{
+					"name": "C7 S2",
+					"chapter": 7,
+					"season": 2,
+					"overall_season": 40,
+					"start_date": "2026-02-21",
+					"end_date": "2026-05-01",
+					"title": "Rising Tides",
+					"theme": "Pirates",
+					"mobile_image": "c7-s2",
+					"desktop_image": "c7-s2"
+				},
+				{
+					"name": "C7 S3",
+					"chapter": 7,
+					"season": 3,
+					"overall_season": 41,
+					"start_date": "2026-05-02",
+					"end_date": "2026-07-10",
+					"title": "Galactic Conquest",
+					"theme": "Space",
+					"mobile_image": "c7-s3",
+					"desktop_image": "c7-s3"
+				},
+				{
+					"name": "C7 S4",
+					"chapter": 7,
+					"season": 4,
+					"overall_season": 42,
+					"start_date": "2026-07-11",
+					"end_date": "2026-09-30",
+					"title": "Autumn Assault",
+					"theme": "Nature",
+					"mobile_image": "c7-s4",
+					"desktop_image": "c7-s4"
+				},
+				{
+					"name": "C7 MS1",
+					"chapter": 7,
+					"season": "MS1",
+					"overall_season": 43,
+					"start_date": "2026-10-01",
+					"end_date": "2026-11-15",
+					"title": "Winter Wonderland",
+					"theme": "Holiday",
+					"mobile_image": "c7-ms1",
+					"desktop_image": "c7-ms1"
+			}
 			]
 		}
 	]

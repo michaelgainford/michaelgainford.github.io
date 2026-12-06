@@ -4159,15 +4159,15 @@
 			"playerName": "Erling Haaland",
 			"playerSlug": "erling-haaland",
 			"playerClubs": [
-				"Manchester City (121)"
+				"Manchester City (124)"
 			],
-			"playerApps": 144,
-			"playerGoals": 122,
+			"playerApps": 146,
+			"playerGoals": 124,
 			"playerLastGoalFor": "Manchester City",
-			"playerLastGoalOpponent": "Arsenal",
-			"playerLastGoalDate": "2026-11-29",
+			"playerLastGoalOpponent": "Brentford",
+			"playerLastGoalDate": "2026-12-05",
 			"playerCurrent": true,
-			"updated": "2026-11-29"
+			"updated": "2026-12-06"
 		}
 	]
 }
