@@ -154,11 +154,15 @@ export default function PremierLeagueHubCardsCarousel({ blocks, imageRoot, conta
 									label={block.button}
 									href={block.buttonHref}
 									title={block.buttonTitle}
+									ariaLabel={block.buttonTitle}
 									background_colour="bg-epl-500"
 									border_colour="border-epl-500"
 									text_colour="text-white"
 									hover_background_colour="hover:bg-epl-800"
 									hover_text_colour="hover:text-amber-400"
+									after=""
+									other_classes=""
+									target=""
 								/>
 							</div>
 						</div>

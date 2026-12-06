@@ -1,0 +1,16 @@
+.arrow::after {
+	content: "";
+	display: block;
+	width: 1rem;
+	height: 1rem;
+	flex-shrink: 0;
+	background-color: currentColor;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='black' stroke-width='1.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+@media (min-width: 64rem) {
+	.arrow::after {
+		width: 1.5rem;
+		height: 1.5rem;
+	}
+}
