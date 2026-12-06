@@ -116,13 +116,14 @@ export default function Component_ForniteChapters() {
 						</div>
 					</div>
 					<div className={`${snapContainerStyles}`} id={`chapter-seasons-container-${index}`}>
-						{chapter.seasons.map((season, index) => (
-							<div key={index} className={snapSlideStyles}>
+						{chapter.seasons.map((season, seasonIndex) => (
+							<div key={seasonIndex} className={snapSlideStyles}>
 								<Image
 									src={`${imagesFolder}chapter-${season.chapter}/${season.mobile_image}-season-artwork.webp`}
 									alt={`Chapter ${season.chapter} Season ${season.season}: ${season.theme}`}
 									width={540}
 									height={315}
+									loading={index === 0 && seasonIndex === 0 ? "eager" : "lazy"}
 									className={snapSlideImageStyles}
 								/>
 								<div className={snapSlideImageOverlayStyles}>
@@ -132,7 +133,7 @@ export default function Component_ForniteChapters() {
 									<div className="run-dates">
 										{new Date(season.start_date).toLocaleDateString('en-GB')} to {new Date(season.end_date).toLocaleDateString('en-GB')}
 									</div>
-									<div className="theme">Theme: ({season.theme})</div>
+									<div className="theme">Theme: {season.theme}</div>
 								</div>
 							</div>
 						))}
