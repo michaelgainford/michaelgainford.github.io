@@ -78,28 +78,6 @@ export default function Component_DevResourcesGrid() {
 
   return (
     <div className="w-full space-y-8 pt-4 md:pt-6 lg:pt-10">
-      <section className="rounded-2xl border border-teal-400/20 bg-black/55 p-4 lg:p-6">
-        <div className="mb-3 flex items-center justify-between gap-3">
-          <h2 className="text-sm uppercase tracking-em-16 text-teal-200 lg:text-base">Quick Launch</h2>
-          <span className="rounded-full border border-teal-400/30 bg-teal-500/10 px-3 py-1 text-xxs uppercase tracking-em-14 text-teal-200/90">
-            Featured Picks
-          </span>
-        </div>
-        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          {quickFeaturedResources.map((resource) => (
-            <a
-              key={`quick-${resource.slug}-${resource.name}`}
-              href={resource.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-lg border border-teal-400/25 bg-teal-900/20 px-3 py-3 text-sm text-slate-100 transition-all hover:border-teal-300/45 hover:bg-teal-800/30"
-            >
-              <p className="font-medium">{resource.name}</p>
-              <p className="mt-1 text-xxs uppercase tracking-em-12 text-teal-200/80">Open Resource</p>
-            </a>
-          ))}
-        </div>
-      </section>
 
       <section className="grid gap-4 lg:grid-cols-[1.2fr_0.8fr]">
         <div className="rounded-2xl border border-teal-400/20 bg-linear-to-br from-teal-950/80 to-black/85 p-5 shadow-card-xl lg:p-6">
