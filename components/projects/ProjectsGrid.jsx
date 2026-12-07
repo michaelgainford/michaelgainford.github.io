@@ -47,7 +47,7 @@ export default function Component_ProjectsGrid() {
 							</Link>
 						</details>
 
-						<Link href={project.href} className={`inline-flex mx-auto min-h-11 items-center gap-3 rounded-full border border-slate-800 bg-slate-900/80 px-4 text-xxs-plus uppercase tracking-em-28 transition-colors duration-300 hover:border-current hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-200 ${project.projectsCard?.iconColour ?? project.color}`}>
+						<Link href={project.href} className={`hidden sm:inline-flex mx-auto min-h-11 items-center gap-3 rounded-full border border-slate-800 bg-slate-900/80 px-4 text-xxs-plus uppercase tracking-em-28 transition-colors duration-300 hover:border-current hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-200 ${project.projectsCard?.iconColour ?? project.color}`}>
 							<span className="text-slate-200">Open Project</span>
 							<span className="sr-only">: {project.name}</span>
 							<span aria-hidden="true" className="text-slate-200">→</span>
