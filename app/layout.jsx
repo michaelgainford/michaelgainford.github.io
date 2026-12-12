@@ -3,6 +3,7 @@ import "./globals.css";
 
 {/* Top level component imports for all pages */}
 import BackToTopButton from "@/components/buttons/BackToTopButton";
+import SeasonalEffects from "@/components/seasonal";
 
 {/* This is my default metadata for pages that don't have any metadata */}
 export const metadata = {
@@ -16,6 +17,7 @@ export default function RootLayout({ children }) {
 			<body className="top font-sans">
 				{children}	
 				<BackToTopButton />
+				<SeasonalEffects />
 			</body>
 		</html>
 	);
