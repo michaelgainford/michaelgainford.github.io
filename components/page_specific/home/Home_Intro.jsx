@@ -43,7 +43,7 @@ const secondaryLinkStyles =
 export function HomeSnapshot({ movieCount, clubPageCount }) {
 	const snapshotItems = [
 		...statItems,
-		{ label: "Movies in the database", value: movieCount.toString().padStart(2, "0"), href: "/projects/movies-database" },
+		{ label: "Movies in db", value: movieCount.toString().padStart(2, "0"), href: "/projects/movies-database" },
 		{ label: "EPL Club Pages", value: clubPageCount.toString().padStart(2, "0"), href: "/projects/football/competitions/english-premier-league/all-clubs" }
 	];
 
@@ -54,9 +54,9 @@ export function HomeSnapshot({ movieCount, clubPageCount }) {
 			</p>
 			<div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:flex-1 lg:auto-rows-fr lg:grid-cols-2">
 				{snapshotItems.map((item) => (
-					<Link key={item.label} href={item.href} className="rounded-lg border border-slate-800 bg-slate-900/80 p-3 sm:rounded-xl sm:p-4 transition-colors hover:border-amber-500/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 lg:grid lg:grid-rows-[1fr_auto_1fr] gap-y-2">
+					<Link key={item.label} href={item.href} className="rounded-lg border border-slate-800 bg-slate-900/80 p-3 sm:rounded-xl sm:p-4 transition-colors hover:border-amber-500/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 lg:grid lg:grid-rows-[auto_auto_auto] gap-y-2">
 						<p className="text-2xl text-slate-100 sm:text-3xl lg:flex lg:items-end lg:text-4xl leading-none text-center justify-center">{item.value}</p>
-						<span aria-hidden="true" className="mx-auto my-3 block h-[3px] w-4 max-w-full rounded-full bg-slate-700 lg:my-1" />
+						<span aria-hidden="true" className="mx-auto my-3 block h-0.75 w-4 max-w-full rounded-full bg-slate-700 lg:my-1" />
 						<p className="mt-1 text-micro uppercase tracking-em-12 text-slate-500 sm:text-xs sm:tracking-em-20 lg:mt-0 lg:flex lg:items-start justify-center text-center">
 							{item.label}
 						</p>
