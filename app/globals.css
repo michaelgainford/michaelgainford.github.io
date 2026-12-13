@@ -379,7 +379,3 @@
     left: 25%;
     animation-delay: 0s;
 }
-.snowflake:nth-of-type(11) {
-    left: 65%;
-    animation-delay: 2.5s;
-}
