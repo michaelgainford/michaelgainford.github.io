@@ -8,7 +8,8 @@ import {
 
 import Header from "@/components/header/_Header";
 import CardForAboutMe from "@/components/page_specific/general/about/CardForAboutMe";
-import CardForTools from "@/components/page_specific/general/about/CardForTools";
+import CardForSitePages from "@/components/page_specific/general/about/CardForSitePages";
+import CardForStyleGuidePreview from "@/components/page_specific/general/about/CardForStyleGuidePreview";
 import CardForRandomJoke from "@/components/page_specific/general/about/CardForRandomJoke";
 import Card_IconsSkills from "@/components/icons/Icons_Skills";
 import Card_IconsSocials from "@/components/icons/Icons_Socials";
@@ -27,7 +28,8 @@ export default function Page_About() {
 				<div className="flex w-full justify-center text-center max-w-450">
 					<div className="grid grid-cols-12 gap-8 xl:gap-y-24 3xl:gap-24 max-lg:mt-8">
 						<CardForAboutMe />
-						<CardForTools />
+						<CardForSitePages />
+						<CardForStyleGuidePreview />
 						<Card_IconsSkills 
 						  heading="Site Built Using" 
 						  heading_styles={brandSharedHeadingStyles} 

@@ -1,0 +1,114 @@
+{
+  "categories": [
+    {
+      "name": "General",
+      "description": "Core site information and documentation",
+      "icon": "📋",
+      "pages": [
+        {
+          "name": "Home",
+          "href": "/",
+          "description": "Main landing page"
+        },
+        {
+          "name": "About",
+          "href": "/general/about",
+          "description": "About Michael and this site"
+        },
+        {
+          "name": "Site Style Guide",
+          "href": "/general/site-style-guide",
+          "description": "Design system, typography, and colors"
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "description": "Portfolio projects showcasing various interests",
+      "icon": "🚀",
+      "pages": [
+        {
+          "name": "All Projects",
+          "href": "/projects",
+          "description": "Overview of all projects"
+        },
+        {
+          "name": "Football",
+          "href": "/projects/football/competitions/english-premier-league",
+          "description": "English Premier League data and statistics"
+        },
+        {
+          "name": "Gaming",
+          "href": "/projects/gaming/the-mag-premier-league",
+          "description": "Gaming projects including The MAG Premier League"
+        },
+        {
+          "name": "Movies Database",
+          "href": "/projects/movies-database",
+          "description": "Movie database and information"
+        },
+        {
+          "name": "Space",
+          "href": "/projects/space",
+          "description": "Space exploration content"
+        },
+        {
+          "name": "Quotes",
+          "href": "/projects/quotes",
+          "description": "Inspirational quotes collection"
+        },
+        {
+          "name": "Jokes",
+          "href": "/projects/jokes",
+          "description": "Jokes and humor"
+        },
+        {
+          "name": "The World",
+          "href": "/projects/the-world",
+          "description": "World information and geography"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "description": "Utility tools and helpers",
+      "icon": "🛠️",
+      "pages": [
+        {
+          "name": "URL Concatenator",
+          "href": "/tools/url-concatenator",
+          "description": "Concatenate URLs with custom separators"
+        }
+      ]
+    },
+    {
+      "name": "Web Development",
+      "description": "Development resources and guides",
+      "icon": "💻",
+      "pages": [
+        {
+          "name": "Dev Resources",
+          "href": "/web-development/dev-resources",
+          "description": "Development tools and resources"
+        }
+      ]
+    },
+    {
+      "name": "Pigeon",
+      "description": "Internal site management and work-in-progress",
+      "icon": "🐦",
+      "pages": [
+        {
+          "name": "Pigeon",
+          "href": "/pigeon",
+          "description": "Site maintenance and admin area"
+        },
+        {
+          "name": "Site Maintenance Tracker",
+          "href": "/pigeon/site-maintenance-tracker",
+          "description": "Track site maintenance and updates"
+        }
+      ]
+    }
+  ]
+}
