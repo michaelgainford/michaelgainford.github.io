@@ -9,7 +9,7 @@ import {
 import Header from "@/components/header/_Header";
 import CardForAboutMe from "@/components/page_specific/general/about/CardForAboutMe";
 import CardForSitePages from "@/components/page_specific/general/about/CardForSitePages";
-import CardForStyleGuidePreview from "@/components/page_specific/general/about/CardForStyleGuidePreview";
+import CardForDesignSystem from "@/components/page_specific/general/about/CardForStyleGuidePreview";
 import CardForRandomJoke from "@/components/page_specific/general/about/CardForRandomJoke";
 import Card_IconsSkills from "@/components/icons/Icons_Skills";
 import Card_IconsSocials from "@/components/icons/Icons_Socials";
@@ -29,7 +29,7 @@ export default function Page_About() {
 					<div className="grid grid-cols-12 gap-8 xl:gap-y-24 3xl:gap-24 max-lg:mt-8">
 						<CardForAboutMe />
 						<CardForSitePages />
-						<CardForStyleGuidePreview />
+						<CardForDesignSystem />
 						<Card_IconsSkills 
 						  heading="Site Built Using" 
 						  heading_styles={brandSharedHeadingStyles} 
