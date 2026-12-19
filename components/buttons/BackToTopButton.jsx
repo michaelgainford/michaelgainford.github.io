@@ -23,7 +23,7 @@ export default function Component_BackToTopButton() {
         <div className={`fixed bottom-4 right-4 z-50 transition-opacity duration-500 ${isVisible ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
             <a
                 href="#top"
-                className="flex items-center justify-center w-12 h-12 bg-slate-800 text-slate-200 rounded-full shadow-lg transition-all hover:transition duration-300 ease-in-out transform hover:scale-105"
+                className="back-to-top flex items-center justify-center w-12 h-12 bg-slate-800 text-slate-200 rounded-full shadow-lg transition-all hover:transition duration-300 ease-in-out transform hover:scale-105"
             >
                 <span className="icon-box size-6">
                     <svg

@@ -32,7 +32,7 @@ export default function SnowflakeToggle() {
 			onClick={handleToggle}
 			aria-label={isVisible ? 'Pause snowflakes' : 'Resume snowflakes'}
 			title={isVisible ? 'Pause snowflakes' : 'Resume snowflakes'}
-			className="fixed bottom-4 left-4 z-50 flex items-center justify-center w-12 h-12 bg-slate-800 rounded-full shadow-lg transition-all hover:scale-105 duration-300 ease-in-out cursor-pointer"
+			className="snowflake-toggle fixed bottom-4 left-4 z-50 flex items-center justify-center w-12 h-12 bg-slate-800 rounded-full shadow-lg transition-all hover:scale-105 duration-300 ease-in-out cursor-pointer"
 		>
 			{isVisible ? (
 				<svg

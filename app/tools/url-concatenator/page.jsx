@@ -6,7 +6,7 @@ import URLConcatenator from "@/components/my_tools/URLConcatenator";
 import Footer from "@/components/footer/_Footer";
 import { globalPageStyles, globalWrapperFixedWidth } from "@/variables/Styles";
 
-const pageStyles = "bg-slate-900 text-slate-400 bg-brand-background bg-repeat";
+const pageStyles = "brand-page bg-slate-900 text-slate-400 bg-brand-background bg-repeat";
 const pageIntroText = "A simple tool to take a starting string, a concatenation character, and an ending string to create a URL.";
 
 export default function Page_UrlConcatenator() {
