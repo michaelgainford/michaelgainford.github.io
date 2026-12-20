@@ -68,7 +68,7 @@ export default function Component_EPLSeasonBySeasonTable() {
 	};
 
 	return (
-		<div className="relative by-season mb-8 ml-[5%] w-[95%] md:ml-[4%] md:w-[96%]">
+		<div className="relative by-season mb-8 ml-[max(5%,calc((100%_-_2000px)/2))] w-[95%] max-w-[2000px] md:ml-[max(4%,calc((100%_-_2000px)/2))] md:w-[96%]">
 			{hasOverflow && (
 				<div className="sticky top-2 z-70 mb-3 flex justify-end gap-2 pr-2">
 					<button

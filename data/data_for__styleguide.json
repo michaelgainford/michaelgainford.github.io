@@ -1,6 +1,12 @@
 {
     "BrandColours": [
         {
+            "class": "amber-400",
+            "class_background": "bg-amber-400",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-amber-400"
+        },
+        {
             "class": "amber-500",
             "class_background": "bg-amber-500",
             "class_background_text": "text-slate-900",
@@ -13,6 +19,12 @@
             "class_text": "text-amber-500/5"
         },
         {
+            "class": "slate-100",
+            "class_background": "bg-slate-100",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-slate-100"
+        },
+        {
             "class": "slate-200",
             "class_as_hex": "#f0f4f8",
             "class_background": "bg-slate-200",
@@ -20,11 +32,23 @@
             "class_text": "text-slate-200"
         },
         {
+            "class": "slate-200/5",
+            "class_background": "bg-slate-200/5",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-slate-200/5"
+        },
+        {
             "class": "slate-200/20",
             "class_as_hex": "#f0f4f820",
             "class_background": "bg-slate-200/20",
             "class_background_text": "text-slate-900",
             "class_text": "text-slate-200/20"
+        },
+        {
+            "class": "slate-300",
+            "class_background": "bg-slate-300",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-slate-300"
         },
         {
             "class": "slate-400",
@@ -69,10 +93,40 @@
             "class_text": "text-slate-800"
         },
         {
+            "class": "slate-800/80",
+            "class_background": "bg-slate-800/80",
+            "class_background_text": "text-slate-400",
+            "class_text": "text-slate-800/80"
+        },
+        {
             "class": "slate-900",
             "class_background": "bg-slate-900",
             "class_background_text": "text-slate-400",
             "class_text": "text-slate-900"
+        },
+        {
+            "class": "slate-950",
+            "class_background": "bg-slate-950",
+            "class_background_text": "text-slate-300",
+            "class_text": "text-slate-950"
+        },
+        {
+            "class": "white",
+            "class_background": "bg-white",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-white"
+        },
+        {
+            "class": "black",
+            "class_background": "bg-black",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-black"
+        },
+        {
+            "class": "transparent",
+            "class_background": "bg-transparent",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-transparent"
         }
     ],
     "CSSContainerWidths": [
@@ -193,6 +247,48 @@
             "class_text": "text-epl"
         },
         {
+            "class": "epl-200",
+            "class_background": "bg-epl-200",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-epl-200"
+        },
+        {
+            "class": "epl-300",
+            "class_background": "bg-epl-300",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-epl-300"
+        },
+        {
+            "class": "epl-500",
+            "class_background": "bg-epl-500",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-epl-500"
+        },
+        {
+            "class": "epl-700",
+            "class_background": "bg-epl-700",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-epl-700"
+        },
+        {
+            "class": "epl-800",
+            "class_background": "bg-epl-800",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-epl-800"
+        },
+        {
+            "class": "magpl",
+            "class_background": "bg-magpl",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-magpl"
+        },
+        {
+            "class": "magpl-500",
+            "class_background": "bg-magpl-500",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-magpl-500"
+        },
+        {
             "class": "fn-dark-blue",
             "class_background": "bg-fn-dark-blue",
             "class_background_text": "text-slate-200",
@@ -205,16 +301,64 @@
             "class_text": "text-fn-light-blue"
         },
         {
-            "class": "magpl",
-            "class_background": "bg-magpl",
+            "class": "sky-50",
+            "class_background": "bg-sky-50",
             "class_background_text": "text-slate-900",
-            "class_text": "text-magpl"
+            "class_text": "text-sky-50"
+        },
+        {
+            "class": "sky-100",
+            "class_background": "bg-sky-100",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-sky-100"
+        },
+        {
+            "class": "sky-200",
+            "class_background": "bg-sky-200",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-sky-200"
+        },
+        {
+            "class": "sky-300",
+            "class_background": "bg-sky-300",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-sky-300"
+        },
+        {
+            "class": "sky-500/10",
+            "class_background": "bg-sky-500/10",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-sky-500/10"
+        },
+        {
+            "class": "rose-50",
+            "class_background": "bg-rose-50",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-rose-50"
+        },
+        {
+            "class": "rose-100",
+            "class_background": "bg-rose-100",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-rose-100"
+        },
+        {
+            "class": "rose-200",
+            "class_background": "bg-rose-200",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-rose-200"
         },
         {
             "class": "rose-500",
             "class_background": "bg-rose-500",
             "class_background_text": "text-slate-200",
             "class_text": "text-rose-500"
+        },
+        {
+            "class": "rose-500/10",
+            "class_background": "bg-rose-500/10",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-rose-500/10"
         },
         {
             "class": "rose-900",
@@ -227,6 +371,90 @@
             "class_background": "bg-rose-950",
             "class_background_text": "text-slate-200",
             "class_text": "text-rose-950"
+        },
+        {
+            "class": "teal-100",
+            "class_background": "bg-teal-100",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-teal-100"
+        },
+        {
+            "class": "teal-200",
+            "class_background": "bg-teal-200",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-teal-200"
+        },
+        {
+            "class": "emerald-50",
+            "class_background": "bg-emerald-50",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-emerald-50"
+        },
+        {
+            "class": "emerald-100",
+            "class_background": "bg-emerald-100",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-emerald-100"
+        },
+        {
+            "class": "emerald-200/30",
+            "class_background": "bg-emerald-200/30",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-emerald-200/30"
+        },
+        {
+            "class": "emerald-400/10",
+            "class_background": "bg-emerald-400/10",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-emerald-400/10"
+        },
+        {
+            "class": "emerald-400/20",
+            "class_background": "bg-emerald-400/20",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-emerald-400/20"
+        },
+        {
+            "class": "emerald-500/25",
+            "class_background": "bg-emerald-500/25",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-emerald-500/25"
+        },
+        {
+            "class": "emerald-600",
+            "class_background": "bg-emerald-600",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-emerald-600"
+        },
+        {
+            "class": "green-200",
+            "class_background": "bg-green-200",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-green-200"
+        },
+        {
+            "class": "green-500/15",
+            "class_background": "bg-green-500/15",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-green-500/15"
+        },
+        {
+            "class": "blue-800",
+            "class_background": "bg-blue-800",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-blue-800"
+        },
+        {
+            "class": "blue-950",
+            "class_background": "bg-blue-950",
+            "class_background_text": "text-slate-200",
+            "class_text": "text-blue-950"
+        },
+        {
+            "class": "fuchsia-400",
+            "class_background": "bg-fuchsia-400",
+            "class_background_text": "text-slate-900",
+            "class_text": "text-fuchsia-400"
         }
     ]
 }

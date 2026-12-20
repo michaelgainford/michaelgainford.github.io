@@ -12,7 +12,7 @@ export default function Component_FeaturedDevResources() {
 					<Link
 						href={resource.resourceData.url}
 						key={index}
-						className="group resource flex w-full items-center gap-3 rounded-lg border border-slate-700/70 bg-slate-900/45 p-4 transition duration-300 hover:-translate-y-1 hover:border-slate-500/80 hover:bg-slate-800/80 sm:gap-4 sm:rounded-xl sm:p-5 lg:p-6"
+						className="home-mini-card group resource flex w-full items-center gap-3 rounded-lg border border-slate-700/70 bg-slate-900/45 p-4 transition duration-300 hover:-translate-y-1 hover:border-slate-500/80 hover:bg-slate-800/80 sm:gap-4 sm:rounded-xl sm:p-5 lg:p-6"
 					>
 						<span className="flex justify-center rounded-xl border border-white/10 bg-black/20 p-2 text-slate-300 sm:p-3">
 							<span className="fill-white text-white size-6 xs:size-7 lg:size-8 3xl:size-10">

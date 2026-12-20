@@ -2733,10 +2733,30 @@
             "watched": true,
             "ageRating": "12",
             "featured": false,
+            "dateWatched": "2026-12-19",
             "migacriticScore": {
                 "B": "8",
                 "D": "8"
             }
+        },
+        {
+            "id": 164,
+            "title": "Avengers: Doomsday",
+            "image": "/movies-images/avengers-doomsday.webp",
+            "imdb_url": "https://www.imdb.com/title/tt1234568/",
+            "description": "The Avengers must come together to stop the powerful villain Doomsday from destroying the world.",
+            "year": 2026,
+            "genre": "Action",
+            "duration": 140,
+            "watched": true,
+            "ageRating": "12",
+            "featured": false,
+            "dateWatched": "2026-12-19",
+            "migacriticScore": {
+                "B": "8",
+                "D": "6"
+            }
+
         }
     ]
 }

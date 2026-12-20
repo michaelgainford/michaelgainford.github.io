@@ -87,7 +87,7 @@ export default function Page_PremierLeagueAllClubs () {
 					</button>
 				</div>
 
-				<div className="min-h-75 w-full px-2 sm:px-4 md:px-8 py-2 sm:py-4">
+				<div className="mx-auto min-h-75 w-full max-w-[2000px] px-2 sm:px-4 md:px-8 py-2 sm:py-4">
 					<div className="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 max-sm:px-1 gap-3 sm:gap-4 xl:gap-10 justify-center">
 						{filteredClubs.map((Club) => {
 							const clubsDir = "/football/premier-league/club-logos";

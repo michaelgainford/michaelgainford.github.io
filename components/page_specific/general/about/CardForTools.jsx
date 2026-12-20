@@ -7,10 +7,10 @@ export default function Component_CardTools() {
 	return (
 		<div
 			data-card="tools"
-			className="col-span-12 px-6 py-12 text-xs transition-all duration-500 border rounded-lg md:col-span-4 something-3 border-slate-500/10 group/tools hover:border-amber-500 lg:p-8 2xl:py-16 @container group/tools"
+			className="col-span-12 px-6 py-12 text-xs transition-all duration-500 border rounded-lg md:col-span-4 something-3 border-slate-500/10 group/tools hover:border-slate-300 lg:p-8 2xl:py-16 @container group/tools"
 		>
 			<h2
-				className={`${sharedHeadingStyles} group-hover/tools:border-amber-500/80`}
+				className={`${sharedHeadingStyles} group-hover/tools:border-slate-300`}
 			>
 				Tools I Created
 			</h2>
@@ -19,7 +19,7 @@ export default function Component_CardTools() {
 					<li key={index} className="flex flex-col gap-2 lg:gap-4">
 						<Link
 							href={tool.href}
-							className={`flex flex-col gap-2 text-lg  text-amber-500/80 hover:bg-slate-900 ${
+							className={`flex flex-col gap-2 text-lg  text-slate-300 hover:bg-slate-900 ${
 								tool.active ? "opacity-100" : "opacity-25"
 							}`}
 						>

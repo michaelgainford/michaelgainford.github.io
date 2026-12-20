@@ -13,7 +13,7 @@ export default function Component_FeaturedProjects() {
 					<Link
 						key={index}
 						href={project.href}
-						className="group project flex aspect-3/2 flex-col items-center justify-center gap-3 rounded-lg border border-slate-700/70 bg-slate-900/45 p-3 text-center tracking-wide transition duration-300 hover:-translate-y-1 hover:border-slate-500/80 hover:bg-slate-800/80 sm:gap-4 sm:rounded-xl sm:p-4"
+						className="home-mini-card group project flex aspect-3/2 flex-col items-center justify-center gap-3 rounded-lg border border-slate-700/70 bg-slate-900/45 p-3 text-center tracking-wide transition duration-300 hover:-translate-y-1 hover:border-slate-500/80 hover:bg-slate-800/80 sm:gap-4 sm:rounded-xl sm:p-4"
 					>
 						<span className="flex w-[30%] justify-center items-end sm:w-[28%] md:w-[24%]">
 							<project.icon
