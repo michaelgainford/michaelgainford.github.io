@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" fill="none">
+	<defs>
+		<linearGradient id="panel" x1="74" y1="48" x2="564" y2="487" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#1e293b"/>
+			<stop offset="1" stop-color="#0f172a"/>
+		</linearGradient>
+		<linearGradient id="shirt" x1="258" y1="246" x2="397" y2="430" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#334155"/>
+			<stop offset="1" stop-color="#1e293b"/>
+		</linearGradient>
+		<linearGradient id="screen" x1="197" y1="275" x2="450" y2="422" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#111827"/>
+			<stop offset="1" stop-color="#020617"/>
+		</linearGradient>
+	</defs>
+
+	<rect x="18" y="18" width="604" height="484" rx="38" fill="url(#panel)" stroke="#475569" stroke-opacity=".55"/>
+	<circle cx="504" cy="128" r="73" fill="#334155" fill-opacity=".26"/>
+	<circle cx="128" cy="376" r="50" fill="#0f766e" fill-opacity=".12"/>
+	<path d="M75 434h490" stroke="#64748b" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/>
+
+	<path d="M222 344c0-71 43-117 98-117h1c57 0 100 46 100 117v62H222v-62Z" fill="url(#shirt)"/>
+	<path d="M285 231h70v48c0 18-15 33-35 33s-35-15-35-33v-48Z" fill="#c98f67"/>
+	<path d="M270 151c0-39 22-65 53-65s54 26 54 65v31c0 38-24 67-54 67s-53-29-53-67v-31Z" fill="#d9a77d"/>
+	<path d="M269 157c-9-53 20-91 59-91 28 0 51 18 58 51 4 17 2 38-5 52-6-21-19-32-37-35-23 17-44 21-74 19l-1 4Z" fill="#172554"/>
+	<path d="M285 177c5-4 12-4 17 0m31 0c5-4 12-4 17 0" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+	<path d="M310 202c7 6 18 6 25 0" stroke="#9a5d48" stroke-width="4" stroke-linecap="round"/>
+	<path d="M267 164c-9 4-12 15-8 26 3 8 9 12 16 12m109-38c9 4 12 15 8 26-3 8-9 12-16 12" fill="#d9a77d"/>
+
+	<path d="M231 292c-29 12-53 37-66 73l-22 60h105l20-89-37-44Zm177 0c29 12 53 37 66 73l22 60H391l-20-89 37-44Z" fill="#29364b"/>
+	<path d="M197 365c-22 12-37 27-43 44-4 11 2 21 13 22h52l27-46-49-20Zm245 0c22 12 37 27 43 44 4 11-2 21-13 22h-52l-27-46 49-20Z" fill="#d9a77d"/>
+
+	<rect x="169" y="248" width="302" height="190" rx="16" fill="#334155"/>
+	<rect x="179" y="258" width="282" height="170" rx="10" fill="url(#screen)"/>
+	<path d="M179 283h282" stroke="#334155" stroke-width="2"/>
+	<circle cx="196" cy="271" r="4" fill="#fb7185"/>
+	<circle cx="210" cy="271" r="4" fill="#fbbf24"/>
+	<circle cx="224" cy="271" r="4" fill="#34d399"/>
+	<path d="m203 309-11 9 11 9m18-18 11 9-11 9" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+	<path d="M250 309h67m-67 18h111m-135 26h53m-53 18h96m-96 18h70" stroke="#64748b" stroke-width="5" stroke-linecap="round"/>
+	<path d="M329 309h51m-71 36h76m-52 18h45" stroke="#fbbf24" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+	<path d="M148 438h344l-28 25H176l-28-25Z" fill="#64748b"/>
+	<path d="M272 442h96l-8 9h-80l-8-9Z" fill="#334155"/>
+
+	<path d="M89 104h47m-23-23v47M518 364h34m-17-17v34" stroke="#38bdf8" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+	<circle cx="526" cy="219" r="5" fill="#fbbf24"/>
+	<circle cx="112" cy="262" r="4" fill="#fbbf24"/>
+</svg>

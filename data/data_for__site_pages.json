@@ -97,33 +97,6 @@
       ]
     },
     {
-      "name": "Gaming",
-      "description": "Gaming projects and competitions",
-      "icon": "🎮",
-      "pages": [
-        {
-          "name": "Fortnite",
-          "href": "/projects/gaming/fortnite",
-          "description": "Fortnite game information"
-        },
-        {
-          "name": "The MAG Premier League",
-          "href": "/projects/gaming/the-mag-premier-league",
-          "description": "Gaming competition and rankings"
-        },
-        {
-          "name": "MAG Premier League - Season 1",
-          "href": "/projects/gaming/the-mag-premier-league/seasons/season-1",
-          "description": "Season 1 results and standings"
-        },
-        {
-          "name": "MAG Premier League - Season 2",
-          "href": "/projects/gaming/the-mag-premier-league/seasons/season-2",
-          "description": "Season 2 results and standings"
-        }
-      ]
-    },
-    {
       "name": "Movies Database",
       "description": "Movie database and information",
       "icon": "🎬",
@@ -152,6 +125,33 @@
           "name": "The Matrix",
           "href": "/projects/movies-database/the-matrix",
           "description": "The Matrix movie information"
+        }
+      ]
+    },
+    {
+      "name": "Gaming",
+      "description": "Gaming projects and competitions",
+      "icon": "🎮",
+      "pages": [
+        {
+          "name": "Fortnite",
+          "href": "/projects/gaming/fortnite",
+          "description": "Fortnite game information"
+        },
+        {
+          "name": "The MAG Premier League",
+          "href": "/projects/gaming/the-mag-premier-league",
+          "description": "Gaming competition and rankings"
+        },
+        {
+          "name": "MAG Premier League - Season 1",
+          "href": "/projects/gaming/the-mag-premier-league/seasons/season-1",
+          "description": "Season 1 results and standings"
+        },
+        {
+          "name": "MAG Premier League - Season 2",
+          "href": "/projects/gaming/the-mag-premier-league/seasons/season-2",
+          "description": "Season 2 results and standings"
         }
       ]
     },
