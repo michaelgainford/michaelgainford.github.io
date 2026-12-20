@@ -1,0 +1,205 @@
+{
+  "categories": [
+    {
+      "name": "General",
+      "description": "Core site information and documentation",
+      "icon": "📋",
+      "pages": [
+        {
+          "name": "Home",
+          "href": "/",
+          "description": "Main landing page"
+        },
+        {
+          "name": "About",
+          "href": "/general/about",
+          "description": "About Michael and this site"
+        },
+        {
+          "name": "Site Style Guide",
+          "href": "/general/site-style-guide",
+          "description": "Design system, typography, and colors"
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "description": "Portfolio projects overview",
+      "icon": "🚀",
+      "pages": [
+        {
+          "name": "All Projects",
+          "href": "/projects",
+          "description": "Overview of all projects"
+        },
+        {
+          "name": "Quotes",
+          "href": "/projects/quotes",
+          "description": "Inspirational quotes collection"
+        },
+        {
+          "name": "Jokes",
+          "href": "/projects/jokes",
+          "description": "Jokes and humor"
+        },
+        {
+          "name": "Space",
+          "href": "/projects/space",
+          "description": "Space exploration content"
+        },
+        {
+          "name": "The World",
+          "href": "/projects/the-world",
+          "description": "World information and geography"
+        }
+      ]
+    },
+    {
+      "name": "Football",
+      "description": "Football competition data and statistics",
+      "icon": "⚽",
+      "pages": [
+        {
+          "name": "English Premier League",
+          "href": "/projects/football/competitions/english-premier-league",
+          "description": "Premier League data, history, and statistics"
+        },
+        {
+          "name": "All Clubs",
+          "href": "/projects/football/competitions/english-premier-league/all-clubs",
+          "description": "Browse all Premier League clubs"
+        },
+        {
+          "name": "History",
+          "href": "/projects/football/competitions/english-premier-league/history",
+          "description": "Premier League history and archives"
+        },
+        {
+          "name": "Seasons",
+          "href": "/projects/football/competitions/english-premier-league/seasons",
+          "description": "Premier League seasons"
+        },
+        {
+          "name": "The 100 Club",
+          "href": "/projects/football/competitions/english-premier-league/the-100-club",
+          "description": "Players with 100+ Premier League appearances"
+        },
+        {
+          "name": "Premier League Records",
+          "href": "/projects/football/competitions/english-premier-league/premier-league-records",
+          "description": "Premier League records and statistics"
+        },
+        {
+          "name": "World Cup 2026",
+          "href": "/projects/football/competitions/world-cup-2026",
+          "description": "FIFA World Cup 2026 information"
+        }
+      ]
+    },
+    {
+      "name": "Movies Database",
+      "description": "Movie database and information",
+      "icon": "🎬",
+      "pages": [
+        {
+          "name": "Movies Database",
+          "href": "/projects/movies-database",
+          "description": "Movie database and information"
+        },
+        {
+          "name": "Batman",
+          "href": "/projects/movies-database/batman",
+          "description": "Batman movie information"
+        },
+        {
+          "name": "Deadpool",
+          "href": "/projects/movies-database/deadpool",
+          "description": "Deadpool movie information"
+        },
+        {
+          "name": "Iron Man",
+          "href": "/projects/movies-database/iron-man",
+          "description": "Iron Man movie information"
+        },
+        {
+          "name": "The Matrix",
+          "href": "/projects/movies-database/the-matrix",
+          "description": "The Matrix movie information"
+        }
+      ]
+    },
+    {
+      "name": "Gaming",
+      "description": "Gaming projects and competitions",
+      "icon": "🎮",
+      "pages": [
+        {
+          "name": "Fortnite",
+          "href": "/projects/gaming/fortnite",
+          "description": "Fortnite game information"
+        },
+        {
+          "name": "The MAG Premier League",
+          "href": "/projects/gaming/the-mag-premier-league",
+          "description": "Gaming competition and rankings"
+        },
+        {
+          "name": "MAG Premier League - Season 1",
+          "href": "/projects/gaming/the-mag-premier-league/seasons/season-1",
+          "description": "Season 1 results and standings"
+        },
+        {
+          "name": "MAG Premier League - Season 2",
+          "href": "/projects/gaming/the-mag-premier-league/seasons/season-2",
+          "description": "Season 2 results and standings"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "description": "Utility tools and helpers",
+      "icon": "🛠️",
+      "pages": [
+        {
+          "name": "URL Concatenator",
+          "href": "/tools/url-concatenator",
+          "description": "Concatenate URLs with custom separators"
+        }
+      ]
+    },
+    {
+      "name": "Web Development",
+      "description": "Development resources and guides",
+      "icon": "💻",
+      "pages": [
+        {
+          "name": "Dev Resources",
+          "href": "/web-development/dev-resources",
+          "description": "Development tools and resources"
+        }
+      ]
+    },
+    {
+      "name": "Pigeon (Admin)",
+      "description": "Internal site management and work-in-progress",
+      "icon": "🐦",
+      "pages": [
+        {
+          "name": "Pigeon",
+          "href": "/pigeon",
+          "description": "Site maintenance and admin area"
+        },
+        {
+          "name": "Site Maintenance Tracker",
+          "href": "/pigeon/site-maintenance-tracker",
+          "description": "Track site maintenance and updates"
+        },
+        {
+          "name": "Wishlist (WIP)",
+          "href": "/pigeon/wip/wishlist",
+          "description": "Work in progress - wishlist features"
+        }
+      ]
+    }
+  ]
+}

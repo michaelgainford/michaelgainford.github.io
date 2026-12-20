@@ -6,6 +6,16 @@
 		<priority>1.00</priority>
 	</url>
 	<url>
+		<loc>https://michaelgainford.dev/general/about</loc>
+		<lastmod>2026-11-08T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/general/site-style-guide</loc>
+		<lastmod>2025-01-19T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
 		<loc>https://michaelgainford.dev/projects</loc>
 		<lastmod>2026-11-22T00:00:00+00:00</lastmod>
 		<priority>0.80</priority>
@@ -16,83 +26,13 @@
 		<priority>0.80</priority>
 	</url>
 	<url>
-		<loc>https://michaelgainford.dev/web-development/dev-resources</loc>
-		<lastmod>2026-11-22T00:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/movies-database</loc>
-		<lastmod>2026-11-22T00:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/movies-database/the-matrix</loc>
-		<lastmod>2026-04-05T00:00:00+00:00</lastmod>
-		<priority>0.64</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/movies-database/batman</loc>
-		<lastmod>2026-04-05T00:00:00+00:00</lastmod>
-		<priority>0.64</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/movies-database/iron-man</loc>
-		<lastmod>2026-04-05T00:00:00+00:00</lastmod>
-		<priority>0.64</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/movies-database/deadpool</loc>
-		<lastmod>2026-04-05T00:00:00+00:00</lastmod>
-		<priority>0.64</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/space</loc>
-		<lastmod>2026-03-28T00:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/gaming/the-mag-premier-league</loc>
-		<lastmod>2025-01-25T22:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/general/about</loc>
-		<lastmod>2026-11-08T00:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/general/site-style-guide</loc>
-		<lastmod>2025-01-19T10:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/gaming/fortnite</loc>
-		<lastmod>2025-12-08T10:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/jokes</loc>
-		<lastmod>2026-03-28T00:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/quotes</loc>
-		<lastmod>2026-03-28T00:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/the-world</loc>
-		<lastmod>2026-11-23T00:00:00+00:00</lastmod>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/football/competitions/world-cup-2026</loc>
-		<lastmod>2026-08-09T00:00:00+00:00</lastmod>
-		<priority>0.64</priority>
-	</url>
-	<url>
 		<loc>https://michaelgainford.dev/projects/football/competitions/english-premier-league/all-clubs</loc>
 		<lastmod>2026-11-22T00:00:00+00:00</lastmod>
+		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/football/competitions/english-premier-league/premier-league-records</loc>
+		<lastmod>2026-10-25T00:00:00+00:00</lastmod>
 		<priority>0.64</priority>
 	</url>
 	<url>
@@ -351,18 +291,13 @@
 		<priority>0.50</priority>
 	</url>
 	<url>
+		<loc>https://michaelgainford.dev/projects/football/competitions/english-premier-league/the-100-club</loc>
+		<lastmod>2026-12-13T00:00:00+00:00</lastmod>
+		<priority>0.64</priority>
+	</url>
+	<url>
 		<loc>https://michaelgainford.dev/projects/football/competitions/english-premier-league/history</loc>
 		<lastmod>2026-10-25T00:00:00+00:00</lastmod>
-		<priority>0.64</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/football/competitions/english-premier-league/premier-league-records</loc>
-		<lastmod>2026-10-25T00:00:00+00:00</lastmod>
-		<priority>0.64</priority>
-	</url>
-	<url>
-		<loc>https://michaelgainford.dev/projects/football/competitions/english-premier-league/the-100-club</loc>
-		<lastmod>2026-11-29T00:00:00+00:00</lastmod>
 		<priority>0.64</priority>
 	</url>
 	<url>
@@ -370,9 +305,19 @@
 		<lastmod>2026-10-25T00:00:00+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://michaelgainford.dev/projects/gaming/the-mag-premier-league/seasons/season-2</loc>
-		<lastmod>2025-12-24T00:00:00+00:00</lastmod>
+		<loc>https://michaelgainford.dev/projects/football/competitions/world-cup-2026</loc>
+		<lastmod>2026-08-09T00:00:00+00:00</lastmod>
 		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/gaming/fortnite</loc>
+		<lastmod>2026-12-06T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/gaming/the-mag-premier-league</loc>
+		<lastmod>2025-01-25T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
 	</url>
 	<url>
 		<loc>https://michaelgainford.dev/projects/gaming/the-mag-premier-league/seasons/season-1</loc>
@@ -380,8 +325,63 @@
 		<priority>0.64</priority>
 	</url>
 	<url>
+		<loc>https://michaelgainford.dev/projects/gaming/the-mag-premier-league/seasons/season-2</loc>
+		<lastmod>2025-12-24T00:00:00+00:00</lastmod>
+		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/jokes</loc>
+		<lastmod>2026-03-28T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/movies-database</loc>
+		<lastmod>2026-11-22T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/movies-database/the-matrix</loc>
+		<lastmod>2026-04-05T00:00:00+00:00</lastmod>
+		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/movies-database/batman</loc>
+		<lastmod>2026-04-05T00:00:00+00:00</lastmod>
+		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/movies-database/iron-man</loc>
+		<lastmod>2026-03-28T00:00:00+00:00</lastmod>
+		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/movies-database/deadpool</loc>
+		<lastmod>2026-04-05T00:00:00+00:00</lastmod>
+		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/quotes</loc>
+		<lastmod>2026-03-28T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/space</loc>
+		<lastmod>2026-03-28T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/projects/the-world</loc>
+		<lastmod>2026-11-23T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
 		<loc>https://michaelgainford.dev/tools/url-concatenator</loc>
 		<lastmod>2025-01-24T00:00:00+00:00</lastmod>
 		<priority>0.64</priority>
+	</url>
+	<url>
+		<loc>https://michaelgainford.dev/web-development/dev-resources</loc>
+		<lastmod>2026-11-22T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
 	</url>
 </urlset>

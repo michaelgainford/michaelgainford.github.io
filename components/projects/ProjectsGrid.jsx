@@ -20,7 +20,7 @@ export default function Component_ProjectsGrid() {
 					<div className="h-1 w-full bg-linear-to-r from-white/0 via-white/10 to-white/0" />
 					<div className="flex flex-1 flex-col items-center justify-center gap-6 p-5 sm:p-6 xl:p-7">
 						<div className="flex flex-col items-center gap-5 sm:py-10 sm:text-center">
-							<div className={`flex h-16 w-16 xl:size-32 shrink-0 items-center justify-center rounded-[1.4rem] border border-slate-800 bg-slate-900/80 transition duration-300 group-hover:border-slate-700 sm:h-20 sm:w-20 ${project.projectsCard?.iconColour ?? project.color}`}>
+							<div className={`project-icon flex h-16 w-16 xl:size-32 shrink-0 items-center justify-center rounded-[1.4rem] border border-slate-800 bg-slate-900/80 transition duration-300 group-hover:border-slate-700 sm:h-20 sm:w-20 ${project.projectsCard?.iconColour ?? project.color}`}>
 								<project.icon
 									fill="currentColor"
 									classes={`h-9 w-auto fill-current transition duration-300 group-hover:scale-105 sm:h-12 ${project.projectsCard?.desktopIconHeight ?? "lg:h-11"}`}

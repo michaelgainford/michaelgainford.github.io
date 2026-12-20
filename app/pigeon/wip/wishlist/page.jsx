@@ -5,7 +5,7 @@ import WishlistGrid from "@/components/pigeon/WishlistGrid";
 import Footer from "@/components/footer/_Footer";
 import { globalPageStyles, globalWrapperFixedWidth } from "@/variables/Styles";
 
-const pageStyles = `bg-slate-900 text-slate-400 bg-brand-background bg-repeat`;
+const pageStyles = `brand-page bg-slate-900 text-slate-400 bg-brand-background bg-repeat`;
 const pageIntroText = `A collection of projects that I have worked on, that are a part of this website. Some of these projects are still in progress, like my digital garden. Different plants needing tending to in different way. Each project has a brief description and a category that it belongs to. Click on a project to learn more about it.`;
 
 export default function Page_Wishlist() {

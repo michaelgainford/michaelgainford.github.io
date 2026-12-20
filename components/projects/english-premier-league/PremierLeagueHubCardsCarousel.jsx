@@ -93,7 +93,7 @@ export default function PremierLeagueHubCardsCarousel({ blocks, imageRoot, conta
 	};
 
 	return (
-		<div className={`${containerClassName} w-full max-w-full overflow-hidden`}>
+		<div className={`${containerClassName} w-full overflow-hidden`}>
 			<div className="mb-3 grid grid-cols-[2.5rem_1fr_2.5rem] items-center gap-3 lg:hidden">
 				<button
 					type="button"
