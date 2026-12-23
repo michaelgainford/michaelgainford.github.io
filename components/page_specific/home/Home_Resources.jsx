@@ -40,7 +40,7 @@ export default function Component_FeaturedDevResources() {
 					text_colour={`text-current`}
 					hover_text_colour={`hover:text-slate-900`}
 					after=""
-					other_classes={``}
+					other_classes={`home-view-all-button`}
 					target={``}
 				/>
 			</div>

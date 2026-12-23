@@ -412,6 +412,14 @@
         border-color: #b6c3d2;
     }
 
+    html[data-theme="light"] .brand-page .home-mini-card-divider {
+        background-color: #94a3b8;
+    }
+
+    html[data-theme="light"] .brand-page .home-view-all-button {
+        border-color: #b6c3d2;
+    }
+
     html[data-theme="light"] .brand-page .home-mini-card .text-slate-500 {
         color: #475569;
     }
