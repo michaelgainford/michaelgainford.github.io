@@ -380,6 +380,24 @@
     animation-delay: 0s;
 }
 
+@supports (interpolate-size: allow-keywords) and selector(::details-content) {
+    @media (prefers-reduced-motion: no-preference) {
+        .project-card-details {
+            interpolate-size: allow-keywords;
+        }
+
+        .project-card-details::details-content {
+            height: 0;
+            overflow: clip;
+            transition: height 300ms ease, content-visibility 300ms allow-discrete;
+        }
+
+        .project-card-details[open]::details-content {
+            height: auto;
+        }
+    }
+}
+
 @layer utilities {
     html[data-theme="light"] {
         color-scheme: light;
@@ -477,6 +495,31 @@
         border-color: rgb(148 163 184 / 35%);
     }
 
+    html[data-theme="light"] .brand-page [class*="border-slate-800"] {
+        border-color: #cbd5e1;
+    }
+
+    html[data-theme="light"] .brand-page [class*="border-slate-700"] {
+        border-color: #cbd5e1;
+    }
+
+    @media (min-width: 40rem) {
+        html[data-theme="light"] .brand-page .project-card-divider {
+            display: block;
+            background-color: #cbd5e1;
+        }
+    }
+
+    html[data-theme="light"] .brand-page .home-mini-card {
+        border-color: #cbd5e1;
+    }
+
+    @media (hover: hover) {
+        html[data-theme="light"] .brand-page .home-mini-card:hover {
+            border-color: #94a3b8;
+        }
+    }
+
     html[data-theme="light"] .brand-page :is([class~="bg-black"], [class^="bg-black/"], [class*=" bg-black/"]) {
         background-color: rgb(15 23 42 / 6%);
     }
@@ -539,6 +582,18 @@
 
     html[data-theme="light"] .brand-page .project-icon.text-teal-300 {
         color: #115e59;
+    }
+
+    html[data-theme="light"] .brand-page .project-icon {
+        background-color: currentColor;
+    }
+
+    html[data-theme="light"] .brand-page .project-icon svg {
+        color: #fff;
+    }
+
+    html[data-theme="light"] .brand-page .project-icon svg[stroke] {
+        stroke: #fff;
     }
 
     html[data-theme="light"] .theme-toggle,

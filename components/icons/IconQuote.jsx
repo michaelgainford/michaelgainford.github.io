@@ -2,7 +2,7 @@ export default function ICON_QUOTE ({classes}) {
   return (
     <svg 
       className={classes} 
-      viewBox={`0 0 32 32`} 
+      viewBox={`-4.8 0 32 32`} 
       version={`1.1`} 
       xmlns={`http://www.w3.org/2000/svg`}>
       <path 
