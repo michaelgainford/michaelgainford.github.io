@@ -56,7 +56,7 @@ export function HomeSnapshot({ movieCount, clubPageCount }) {
 				{snapshotItems.map((item) => (
 					<Link key={item.label} href={item.href} className="home-mini-card rounded-lg border border-slate-800 bg-slate-900/80 p-3 sm:rounded-xl sm:p-4 transition-colors hover:border-amber-500/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 lg:grid lg:grid-rows-[auto_auto_auto] gap-y-2">
 						<p className="text-2xl text-slate-100 sm:text-3xl lg:flex lg:items-end lg:text-4xl leading-none text-center justify-center">{item.value}</p>
-						<span aria-hidden="true" className="mx-auto my-3 block h-0.75 w-4 max-w-full rounded-full bg-slate-700 lg:my-1" />
+						<span aria-hidden="true" className="home-mini-card-divider mx-auto my-3 block h-0.75 w-4 max-w-full rounded-full bg-slate-700 lg:my-1" />
 						<p className="mt-1 text-micro uppercase tracking-em-12 text-slate-500 sm:text-xs sm:tracking-em-20 lg:mt-0 lg:flex lg:items-start justify-center text-center">
 							{item.label}
 						</p>

@@ -2271,9 +2271,10 @@
             "year": 2003,
             "genre": "Action",
             "duration": 111,
-            "watched": false,
+            "watched": true,
             "ageRating": "18",
             "featured": false,
+            "dateWatched": "2026-12-26",
             "migacriticScore": {
                 "B": "N/A",
                 "D": "9"
@@ -2733,7 +2734,7 @@
             "watched": true,
             "ageRating": "12",
             "featured": false,
-            "dateWatched": "2026-12-19",
+            "dateWatched": "2026-08-14",
             "migacriticScore": {
                 "B": "8",
                 "D": "8"
