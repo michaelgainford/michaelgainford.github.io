@@ -78,7 +78,11 @@ export default function Component_EPL100ClubScorerData() {
 				return leftPlayer.playerName.localeCompare(rightPlayer.playerName);
 			}
 
-			return rightPlayer.playerGoals - leftPlayer.playerGoals;
+			return (
+				rightPlayer.playerGoals - leftPlayer.playerGoals ||
+				getGoalRate(rightPlayer.playerGoals, rightPlayer.playerApps) -
+					getGoalRate(leftPlayer.playerGoals, leftPlayer.playerApps)
+			);
 		});
 	}, [searchTerm, sortBy, statusFilter]);
 
