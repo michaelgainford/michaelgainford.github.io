@@ -61,16 +61,17 @@ export default function Component_MoviesToWatch() {
 	};
 
 	return (
-		<section className="w-full py-4 my-8 border rounded-xl xl:py-8 border-slate-800/80 bg-slate-950/70 xl:my-16 px-4 lg:px-6" id="to-watch">
+		<section className="my-10 w-full border-t border-white/8 pt-8 xl:my-16" id="to-watch">
 		<div className="mb-5 flex items-center justify-between gap-4">
 			<h2 className="text-sm font-semibold uppercase tracking-em-18 text-slate-200 lg:text-base">To Watch</h2>
-			<span className="text-xxs uppercase tracking-wider rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1 text-slate-300">{unwatchedMovies.length} movies</span>
+			<span className="rounded-full bg-white/5 px-3 py-1.5 text-xxs uppercase tracking-wider text-slate-300">{unwatchedMovies.length} movies</span>
 		</div>
 		<div className="relative min-h-25">
 			{/* Left scroll button */}
 			<button
 				onClick={scrollLeft}
-				className="absolute left-4 top-1/2 -translate-y-1/2 z-20 bg-black/90 hover:bg-black text-white p-3 rounded-full transition-all duration-300 shadow-lg cursor-pointer"
+				type="button"
+				className="absolute left-3 top-1/2 -translate-y-1/2 z-20 cursor-pointer rounded-full bg-slate-800/90 p-3 text-slate-100 shadow-lg ring-1 ring-inset ring-white/10 backdrop-blur-sm transition-all duration-300 hover:bg-slate-700"
 				aria-label="Scroll left"
 			>
 				<svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
@@ -81,7 +82,8 @@ export default function Component_MoviesToWatch() {
 			{/* Right scroll button */}
 			<button
 				onClick={scrollRight}
-				className="absolute right-4 top-1/2 -translate-y-1/2 z-20 bg-black/90 hover:bg-black text-white p-3 rounded-full transition-all duration-300 shadow-lg cursor-pointer"
+				type="button"
+				className="absolute right-3 top-1/2 -translate-y-1/2 z-20 cursor-pointer rounded-full bg-slate-800/90 p-3 text-slate-100 shadow-lg ring-1 ring-inset ring-white/10 backdrop-blur-sm transition-all duration-300 hover:bg-slate-700"
 				aria-label="Scroll right"
 			>
 				<svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
@@ -91,11 +93,11 @@ export default function Component_MoviesToWatch() {
 
 		<div ref={scrollContainerRef} className="min-h-25 movies-grid w-full grid grid-flow-col auto-cols-max gap-x-4 gap-y-0 xl:gap-x-12 overflow-x-auto snap-x snap-mandatory no-scrollbar">
 			{unwatchedMovies.map((movie, id) => (
-			<a key={id} href={movie.imdb_url} target="_blank" rel="noreferrer" className="grid row-span-3 grid-rows-subgrid gap-y-0 duration-300 ease-in-out cursor-pointer movie-card text-light_colour border border-slate-800/80 rounded-md bg-slate-950/80 group hover:bg-slate-900/85 snap-always snap-center shrink-0 w-36 overflow-hidden transition-all hover:border-slate-600/80">
+			<a key={id} href={movie.imdb_url} target="_blank" rel="noreferrer" className="movie-card group grid w-36 shrink-0 cursor-pointer snap-center snap-always row-span-3 grid-rows-subgrid gap-y-0 overflow-hidden rounded-xl border border-white/10 bg-slate-900/70 text-light_colour shadow-lg shadow-black/15 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-amber-200/20 hover:bg-slate-800/85 hover:shadow-xl hover:shadow-black/25">
 			<div className="w-full max-w-full movie-poster flex-shrink-0">
 				<Image 
 					src={failedImages.has(movie.image) ? PLACEHOLDER_IMAGE : movie.image} 
-					className="aspect-2/3 h-auto w-full border-tl-md border-tr-md object-cover duration-1000 xl:opacity-50 xl:group-hover:opacity-100 group-hover:ease-in-out" 
+					className="aspect-2/3 h-auto w-full scale-100 rounded-t-xl object-cover duration-700 group-hover:scale-[1.025]"
 					alt={movie.title} 
 					width={144} 
 					height={216}
@@ -107,13 +109,13 @@ export default function Component_MoviesToWatch() {
 				/>
 			</div>
 				<div className="grid row-span-2 grid-rows-subgrid gap-y-0 w-full movie-info">
-					<p className="movie-title bg-slate-950/70 w-full py-2 px-3 group-hover:pt-2 ease-in-out duration-300 xl:opacity-50 xl:group-hover:opacity-100 text-xs flex items-center justify-center line-clamp-3 text-center">
+					<p className="movie-title flex min-h-16 w-full items-start justify-center bg-slate-900/80 px-3 py-3 text-center text-xs leading-5 tracking-wide transition-colors duration-300 line-clamp-3 group-hover:bg-slate-800">
 						{movie.title}
 					</p>
-					<div className="grid grid-cols-3 border-t border-slate-800/80 text-xxs tracking-wide uppercase text-slate-300 flex-shrink-0">
-						<span className="px-2 py-1 text-center border-r border-slate-800/80">{movie.year}</span>
-						<span className="px-2 py-1 text-center border-r border-slate-800/80">{movie.ageRating || "NR"}</span>
-						<span className="px-2 py-1 text-center">{movie.duration} mins</span>
+					<div className="grid flex-shrink-0 grid-cols-3 border-t border-white/6 text-xxs tracking-wide uppercase text-slate-400">
+						<span className="border-r border-white/6 px-2 py-1.5 text-center">{movie.year}</span>
+						<span className="border-r border-white/6 px-2 py-1.5 text-center">{movie.ageRating || "NR"}</span>
+						<span className="px-2 py-1.5 text-center">{movie.duration} mins</span>
 					</div>
 				</div>
 			</a>

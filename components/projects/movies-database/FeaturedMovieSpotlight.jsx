@@ -58,7 +58,7 @@ export default function Component_FeaturedMovieSpotlight() {
 
 	return (
 		<div
-			className="grid touch-pan-y touch-pinch-zoom grid-cols-1 overflow-hidden rounded-2xl border border-slate-800/80 bg-slate-950/70 shadow-card-xl lg:order-first lg:grid-cols-[200px_minmax(0,1fr)]"
+			className="grid touch-pan-y touch-pinch-zoom grid-cols-1 overflow-hidden rounded-2xl bg-slate-900/55 shadow-xl shadow-black/20 ring-1 ring-inset ring-white/8 lg:order-first lg:grid-cols-[200px_minmax(0,1fr)]"
 			onMouseEnter={() => setIsPaused(true)}
 			onMouseLeave={() => setIsPaused(false)}
 			onTouchStart={handleTouchStart}
@@ -68,27 +68,39 @@ export default function Component_FeaturedMovieSpotlight() {
 				setIsTouching(false);
 			}}
 		>
-			<div className="relative mx-auto w-full max-w-50 aspect-2/3 bg-black lg:mx-0">
+			<div className="relative h-85 w-full overflow-hidden bg-black py-5 lg:mx-0 lg:h-75 lg:max-w-50 lg:py-0">
 				<Image
 					src={featuredMovie.image}
-					alt={featuredMovie.title}
+					alt=""
+					aria-hidden="true"
 					fill
-					className="object-cover"
-					sizes="200px"
+					className="scale-110 object-cover opacity-35 blur-xl"
+					sizes="(min-width: 64rem) 200px, 100vw"
 					loading="eager"
 				/>
-				<div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
-				<div className="absolute left-4 top-4 rounded-full border border-slate-700/80 bg-slate-900/80 px-3 py-1 text-xxs uppercase tracking-em-18 text-slate-300">
+				<div className="absolute inset-0 bg-slate-950/35" aria-hidden="true" />
+				<div className="relative z-10 mx-auto h-75 w-50">
+					<Image
+						src={featuredMovie.image}
+						alt={featuredMovie.title}
+						fill
+						className="object-contain"
+						sizes="200px"
+						loading="eager"
+					/>
+					<div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+				</div>
+				<div className="absolute left-4 top-4 z-20 rounded-full bg-slate-950/75 px-3 py-1 text-xxs uppercase tracking-em-18 text-amber-100 ring-1 ring-inset ring-amber-200/20 backdrop-blur-sm">
 					Featured Movie
 				</div>
 			</div>
 			<div className="flex flex-col justify-between gap-5 p-5 lg:p-7">
 				<div>
 					<div className="mb-3 flex flex-wrap gap-2 text-xxs uppercase tracking-em-16 text-slate-300">
-						<span className="rounded-full border border-slate-700 bg-slate-900/70 px-3 py-1">{featuredMovie.genre}</span>
-						<span className="rounded-full border border-slate-700 bg-slate-900/70 px-3 py-1">{featuredMovie.year}</span>
-						<span className="rounded-full border border-slate-700 bg-slate-900/70 px-3 py-1">{featuredMovie.duration} mins</span>
-						<span className="rounded-full border border-slate-700 bg-slate-900/70 px-3 py-1">Rating: {featuredMovieScore !== null ? featuredMovieScore : "N/A"}</span>
+						<span className="rounded-full bg-white/6 px-3 py-1 ring-1 ring-inset ring-white/8">{featuredMovie.genre}</span>
+						<span className="rounded-full bg-white/6 px-3 py-1 ring-1 ring-inset ring-white/8">{featuredMovie.year}</span>
+						<span className="rounded-full bg-white/6 px-3 py-1 ring-1 ring-inset ring-white/8">{featuredMovie.duration} mins</span>
+						<span className="rounded-full bg-amber-300/10 px-3 py-1 text-amber-100 ring-1 ring-inset ring-amber-200/15">Rating: {featuredMovieScore !== null ? featuredMovieScore : "N/A"}</span>
 					</div>
 					<h2 className="text-xl font-semibold uppercase tracking-wide text-slate-100 lg:text-3xl">{featuredMovie.title}</h2>
 					<p className="mt-4 max-w-[70ch] text-sm leading-7 text-slate-300 lg:text-base">{featuredMovie.description}</p>
@@ -104,8 +116,8 @@ export default function Component_FeaturedMovieSpotlight() {
 								type="button"
 								onClick={() => setActiveIndex(index)}
 								aria-label={`Show ${movie.title}`}
-								className={`h-2.5 w-2.5 rounded-full transition-all ${
-									index === activeIndex ? "bg-slate-300" : "bg-slate-600 hover:bg-slate-500"
+								className={`h-2.5 rounded-full transition-all ${
+									index === activeIndex ? "w-7 bg-amber-300" : "w-2.5 bg-slate-600 hover:bg-slate-400"
 								}`}
 							/>
 						))}

@@ -10,10 +10,24 @@ const watchedMoviesCombinedStyles = `${watchedMoviesSharedStyles} ${watchedMovie
 const numberFormatter = new Intl.NumberFormat("en-GB");
 const PLACEHOLDER_IMAGE = "/placeholder-files/square-template.webp";
 const ageRatingSortOrder = ["PG", "12", "15", "18", "NR"];
-const selectStyles = "w-full appearance-none rounded-md border border-slate-700/80 bg-slate-950/80 px-3 py-2 pr-12 text-sm text-slate-100 outline-none transition-all focus:border-slate-500";
+const selectStyles = "w-full appearance-none rounded-xl border border-white/10 bg-slate-900/55 px-4 py-3 pr-12 text-sm text-slate-100 outline-none transition-all focus:border-amber-300/40 focus:ring-2 focus:ring-amber-300/10";
+const sortByDateWatched = (direction) => (a, b) => {
+	const dateA = a.dateWatched ? Date.parse(a.dateWatched) : Number.NaN;
+	const dateB = b.dateWatched ? Date.parse(b.dateWatched) : Number.NaN;
+	const hasDateA = Number.isFinite(dateA);
+	const hasDateB = Number.isFinite(dateB);
+
+	if (!hasDateA && !hasDateB) return a.title.localeCompare(b.title);
+	if (!hasDateA) return 1;
+	if (!hasDateB) return -1;
+
+	return direction * (dateA - dateB) || a.title.localeCompare(b.title);
+};
 
 const sortOptions = {
 	"title-asc": (a, b) => a.title.localeCompare(b.title),
+	"watched-desc": sortByDateWatched(-1),
+	"watched-asc": sortByDateWatched(1),
 	"year-desc": (a, b) => b.year - a.year,
 	"duration-desc": (a, b) => b.duration - a.duration,
 	"rating-desc": (a, b) => {
@@ -126,13 +140,13 @@ export default function Component_MoviesWatched() {
 	};
 
 	return (
-		<section className="relative w-full max-w-full overflow-hidden rounded-xl bg-slate-950/70" id="watched-movies">
+		<section className="relative w-full max-w-full overflow-hidden border-t border-white/8 pt-7" id="watched-movies">
 			<div className="mb-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
 				<h2 className="text-sm font-semibold uppercase tracking-em-18 text-slate-200 lg:text-base">Watched Movies</h2>
 				<div className="flex flex-wrap gap-2 text-xxs uppercase tracking-wide text-slate-300 sm:justify-end">
-					<span className="rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1">Visible: {numberFormatter.format(filteredMovies.length)}</span>
-					<span className="hidden rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1 sm:inline-block">Genres: {genres.length - 1}</span>
-					<span className="hidden rounded-md border border-slate-700/80 bg-slate-900/70 px-2 py-1 sm:inline-block">Avg: {averageDuration} mins</span>
+					<span className="rounded-full bg-white/5 px-3 py-1.5">Visible: {numberFormatter.format(filteredMovies.length)}</span>
+					<span className="hidden rounded-full bg-white/5 px-3 py-1.5 sm:inline-block">Genres: {genres.length - 1}</span>
+					<span className="hidden rounded-full bg-white/5 px-3 py-1.5 sm:inline-block">Avg: {averageDuration} mins</span>
 				</div>
 			</div>
 
@@ -142,7 +156,7 @@ export default function Component_MoviesWatched() {
 					value={searchTerm}
 					onChange={(event) => setSearchTerm(event.target.value)}
 					placeholder="Search title or genre"
-					className="rounded-md border border-slate-700/80 bg-slate-950/80 px-3 py-2 text-sm text-slate-100 outline-none transition-all focus:border-slate-500"
+					className="rounded-xl border border-white/10 bg-slate-900/55 px-4 py-3 text-sm text-slate-100 outline-none transition-all placeholder:text-slate-500 focus:border-amber-300/40 focus:ring-2 focus:ring-amber-300/10"
 				/>
 				<div className="relative">
 					<select
@@ -173,7 +187,9 @@ export default function Component_MoviesWatched() {
 						className={selectStyles}
 					>
 						<option value="title-asc">Sort: Title (A-Z)</option>
-						<option value="year-desc">Sort: Newest First</option>
+						<option value="watched-desc">Sort: Date Watched (Newest)</option>
+						<option value="watched-asc">Sort: Date Watched (Oldest)</option>
+						<option value="year-desc">Sort: Release Year (Newest)</option>
 						<option value="duration-desc">Sort: Longest First</option>
 						<option value="rating-desc">Sort: Rating (High to Low)</option>
 						<option value="rating-asc">Sort: Rating (Low to High)</option>
@@ -199,7 +215,7 @@ export default function Component_MoviesWatched() {
 					className="mb-3 flex w-full items-center justify-between rounded-md border border-slate-700/80 bg-slate-950/80 px-3 py-2 text-sm text-slate-100 transition-all hover:border-slate-500 lg:hidden"
 					aria-expanded={showAdvancedFilters}
 				>
-					<span className="font-medium uppercase tracking-em-14">Age Rating Filter</span>
+					<span>Age Rating Filter</span>
 					<svg
 						className={`h-4 w-4 transition-transform ${showAdvancedFilters ? 'rotate-180' : ''}`}
 						viewBox="0 0 24 24"
@@ -213,7 +229,7 @@ export default function Component_MoviesWatched() {
 					</svg>
 				</button>
 
-				<div className={`rounded-md border border-slate-700/80 bg-slate-950/80 p-3 ${showAdvancedFilters ? 'block' : 'hidden'} lg:block`}>
+				<div className={`rounded-xl bg-slate-900/35 p-4 ring-1 ring-inset ring-white/7 ${showAdvancedFilters ? 'block' : 'hidden'} lg:block`}>
 					<div className="mb-2 flex items-center justify-between gap-3">
 						<p className="text-xxs uppercase tracking-em-14 text-slate-300">Age Rating Filter</p>
 						<button
@@ -229,12 +245,12 @@ export default function Component_MoviesWatched() {
 							const isSelected = selectedAgeRatings.includes(rating);
 
 							return (
-								<label key={rating} className={`inline-flex cursor-pointer items-center gap-2 rounded-md border px-3 py-1.5 text-xs uppercase tracking-wide transition-all ${isSelected ? "border-slate-500 bg-slate-800/80 text-slate-100" : "border-slate-600/70 bg-slate-900/50 text-slate-300 hover:border-slate-500"}`}>
+								<label key={rating} className={`inline-flex cursor-pointer items-center gap-2 rounded-lg px-3 py-1.5 text-xs uppercase tracking-wide transition-all ${isSelected ? "bg-amber-300/15 text-amber-100 ring-1 ring-inset ring-amber-200/25" : "bg-white/5 text-slate-300 ring-1 ring-inset ring-white/8 hover:bg-white/10"}`}>
 									<input
 										type="checkbox"
 										checked={isSelected}
 										onChange={() => handleAgeRatingToggle(rating)}
-										className="h-3.5 w-3.5 accent-slate-300"
+										className="h-3.5 w-3.5 accent-amber-300"
 									/>
 									<span>{rating}</span>
 								</label>
@@ -247,7 +263,8 @@ export default function Component_MoviesWatched() {
 			<div className="relative">
 				<button
 					onClick={scrollLeft}
-					className="absolute left-4 top-[calc(50%-1rem)] -translate-y-1/2 z-20 bg-black/90 hover:bg-black text-white p-3 rounded-full shadow-lg transition-all duration-300 cursor-pointer xl:hidden"
+					type="button"
+					className="absolute left-3 top-[calc(50%-1rem)] -translate-y-1/2 z-20 cursor-pointer rounded-full bg-slate-800/90 p-3 text-slate-100 shadow-lg ring-1 ring-inset ring-white/10 backdrop-blur-sm transition-all duration-300 hover:bg-slate-700 xl:hidden"
 					aria-label="Scroll left"
 				>
 					<svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
@@ -257,7 +274,8 @@ export default function Component_MoviesWatched() {
 
 				<button
 					onClick={scrollRight}
-					className="absolute right-4 top-[calc(50%-1rem)] -translate-y-1/2 z-20 bg-black/90 hover:bg-black text-white p-3 rounded-full shadow-lg transition-all duration-300 cursor-pointer xl:hidden"
+					type="button"
+					className="absolute right-3 top-[calc(50%-1rem)] -translate-y-1/2 z-20 cursor-pointer rounded-full bg-slate-800/90 p-3 text-slate-100 shadow-lg ring-1 ring-inset ring-white/10 backdrop-blur-sm transition-all duration-300 hover:bg-slate-700 xl:hidden"
 					aria-label="Scroll right"
 				>
 					<svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
@@ -272,12 +290,12 @@ export default function Component_MoviesWatched() {
 					href={movie.imdb_url}
 					target="_blank"
 					rel="noreferrer"
-					className="grid row-span-3 grid-rows-subgrid gap-y-0 w-52 shrink-0 duration-300 ease-in-out border cursor-pointer border-slate-800/80 text-light_colour group bg-slate-950/85 hover:bg-slate-900/85 xl:max-w-50 xl:w-auto 2xl:max-w-50 snap-always snap-center max-xl:mr-6 mb-8 relative before:pointer-events-none before:transform-gpu before:absolute before:left-0 before:top-0 before:-z-1 before:h-full before:w-full before:bg-slate-500/35 before:opacity-0 before:blur-[28px] before:transition-opacity before:content-[''] hover:before:opacity-100 rounded-sm overflow-hidden"
+					className="group relative mb-10 grid w-52 shrink-0 cursor-pointer row-span-3 grid-rows-subgrid gap-y-0 snap-center snap-always overflow-hidden rounded-xl border border-white/10 bg-slate-900/70 text-light_colour shadow-lg shadow-black/15 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:border-amber-200/20 hover:bg-slate-800/85 hover:shadow-xl hover:shadow-black/25 max-xl:mr-4 xl:w-auto xl:max-w-50 2xl:max-w-50"
 				>
 					<div className="relative w-full max-w-full movie-poster bg-black aspect-2/3">
 						<Image 
 							src={failedImages.has(movie.image) ? PLACEHOLDER_IMAGE : movie.image} 
-							className="h-full w-full object-cover duration-1000 xl:opacity-50 xl:group-hover:opacity-100 scale-100 xl:group-hover:ease-in-out rounded-xs" 
+							className="h-full w-full scale-100 rounded-t-xl object-cover duration-700 group-hover:scale-[1.025]"
 							alt={movie.title} 
 							height={300} 
 							width={200}
@@ -288,19 +306,19 @@ export default function Component_MoviesWatched() {
 								}
 							}}
 						/>
-						<span className="absolute left-2 top-2 rounded-sm bg-slate-950/85 px-2 py-1 text-xxs tracking-wide text-slate-300">{movie.year}</span>
-						<span className="absolute right-2 top-2 rounded-sm bg-slate-950/85 px-2 py-1 text-xxs tracking-wide text-slate-300">{movie.ageRating || "NR"}</span>
+						<span className="absolute left-2 top-2 rounded-full bg-slate-950/75 px-2.5 py-1 text-xxs tracking-wide text-slate-200 backdrop-blur-sm">{movie.year}</span>
+						<span className="absolute right-2 top-2 rounded-full bg-slate-950/75 px-2.5 py-1 text-xxs tracking-wide text-slate-200 backdrop-blur-sm">{movie.ageRating || "NR"}</span>
 					</div>
 					<div className="grid row-span-2 grid-rows-subgrid gap-y-0 w-full transition-all duration-300 movie-info">
-						<p className="movie-title bg-slate-950/70 w-full px-2 py-2 ease-in-out duration-300 text-center text-xs min-h-15 max-w-full flex items-center justify-center xl:text-sm line-clamp-2">{movie.title}</p>
-						<div className="grid grid-cols-2 text-xxs tracking-wide uppercase text-slate-300 border-t border-slate-800/70">
-							<span className="px-2 py-1 text-center border-r border-slate-800/70 truncate">{movie.genre}</span>
-							<span className="px-2 py-1 text-center">{movie.duration} mins</span>
+						<p className="movie-title flex min-h-17 w-full max-w-full items-start justify-center bg-slate-900/80 px-3 py-3 text-center text-xs leading-5 tracking-wide transition-colors duration-300 line-clamp-2 group-hover:bg-slate-800 xl:text-sm">{movie.title}</p>
+						<div className="grid grid-cols-2 border-t border-white/6 text-xxs tracking-wide uppercase text-slate-400">
+							<span className="truncate border-r border-white/6 px-2 py-1.5 text-center">{movie.genre}</span>
+							<span className="px-2 py-1.5 text-center">{movie.duration} mins</span>
 												{(() => {
 													const averageScore = getAverageMigacriticScore(movie);
 													const score = averageScore !== null ? averageScore : "N/A";
 													return (
-																<div className={`col-span-2 w-full border-t border-slate-800/70 px-2 py-1 text-center text-xxs uppercase tracking-wide text-slate-300/80 ${averageScore === null ? "opacity-50" : ""}`}>
+																<div className={`col-span-2 w-full border-t border-white/6 px-2 py-1.5 text-center text-xxs uppercase tracking-wide text-amber-200/75 ${averageScore === null ? "opacity-50" : ""}`}>
 															MIGACRITIC SCORE: {score}
 														</div>
 													);
