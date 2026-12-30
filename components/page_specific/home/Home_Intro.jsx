@@ -96,9 +96,6 @@ export default function Component_HomePageIntro({ movieCount, clubPageCount }) {
 							<Link href="/web-development/dev-resources" className={secondaryLinkStyles}>
 								Explore Resources
 							</Link>
-							<Link href="/general/about" className={secondaryLinkStyles}>
-								About This Site
-							</Link>
 						</div>
 					</div>
 				</div>
