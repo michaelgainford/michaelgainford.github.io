@@ -16,6 +16,7 @@ import Icon_Pill from "@/components/icons/IconPill";
 import Icon_Planet from "@/components/icons/IconPlanet";
 import Icon_PremierLeagueSimple from "@/components/icons/IconPremierLeagueLogoSimple";
 import Icon_Quote from "@/components/icons/IconQuote";
+import Icon_Euro2024 from "@/components/icons/IconEuro2024";
 
 
 {/********************************
@@ -69,6 +70,30 @@ const dataForAllProjects = [
     },
     projectsCard: {
       textColour: "text-slate-100"
+    }
+  },
+  {
+    name: "European Championships 2028",
+    href: "/projects/football/competitions/european-championships-2028",
+    icon: Icon_Euro2024,
+    color: "text-blue-100",
+    bg: "bg-blue-950/80",
+    border: "border-blue-700",
+    divider: "divide-blue-700",
+    hover: "hover:bg-blue-900",
+    card_colour: "text-blue-100",
+    group: "group/euro-2028",
+    groupHover: "group-hover/euro-2028:fill-blue-100 group-hover/euro-2028:text-blue-100",
+    description: "A planning hub for the 2028 European Championships.",
+    category: "football",
+    projectStatus: {
+      underConstruction: false,
+      featuredProject: false,
+      archived: false
+    },
+    projectsCard: {
+      textColour: "text-blue-100",
+      iconColour: "text-blue-300"
     }
   },
   {

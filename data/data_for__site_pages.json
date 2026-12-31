@@ -93,6 +93,11 @@
           "name": "World Cup 2026",
           "href": "/projects/football/competitions/world-cup-2026",
           "description": "FIFA World Cup 2026 information"
+        },
+        {
+          "name": "European Championships 2028",
+          "href": "/projects/football/competitions/european-championships-2028",
+          "description": "European Championships 2028 tournament information"
         }
       ]
     },

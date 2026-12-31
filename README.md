@@ -130,6 +130,7 @@ To update the generated XML sitemap, use `npm run sitemap:update`. See the
       - **[THE 100 CLUB](https://michaelgainford.dev/projects/football/competitions/english-premier-league/the-100-club)**: Players with 100 or more Premier League goals.
       - **[RECORDS](https://michaelgainford.dev/projects/football/competitions/english-premier-league/premier-league-records)**: Notable Premier League records and statistics.
     - **[WORLD CUP 2026](https://michaelgainford.dev/projects/football/competitions/world-cup-2026)**: A project hub for the 2026 FIFA World Cup.
+    - **[EUROPEAN CHAMPIONSHIPS 2028](https://michaelgainford.dev/projects/football/competitions/european-championships-2028)**: A planning hub for the 2028 European Championships.
   - **GAMING**
     - **[FORTNITE](https://michaelgainford.dev/projects/gaming/fortnite)**: Fortnite information and themed content.
     - **[THE MAG PREMIER LEAGUE](https://michaelgainford.dev/projects/gaming/the-mag-premier-league)**: An online eFootball league hub.

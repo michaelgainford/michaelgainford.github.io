@@ -310,6 +310,11 @@
 		<priority>0.64</priority>
 	</url>
 	<url>
+		<loc>https://michaelgainford.dev/projects/football/competitions/european-championships-2028</loc>
+		<lastmod>2026-12-31T00:00:00+00:00</lastmod>
+		<priority>0.80</priority>
+	</url>
+	<url>
 		<loc>https://michaelgainford.dev/projects/gaming/fortnite</loc>
 		<lastmod>2026-12-06T00:00:00+00:00</lastmod>
 		<priority>0.80</priority>
