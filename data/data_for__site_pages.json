@@ -134,6 +134,18 @@
       ]
     },
     {
+      "name": "TV Programmes",
+      "description": "TV programme database and information",
+      "icon": "📺",
+      "pages": [
+        {
+          "name": "TV Programmes",
+          "href": "/projects/tv-programmes",
+          "description": "Watched, currently watching, and recommended television programmes"
+        }
+      ]
+    },
+    {
       "name": "Gaming",
       "description": "Gaming projects and competitions",
       "icon": "🎮",

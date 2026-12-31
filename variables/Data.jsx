@@ -169,6 +169,31 @@ const dataForAllProjects = [
     }
   },
   {
+    name: "TV Programmes",
+    href: "/projects/tv-programmes",
+    icon: Icon_Movies,
+    color: "text-fuchsia-200",
+    card_colour: "text-fuchsia-100",
+    bg: "bg-indigo-950/80",
+    border: "border-fuchsia-700/40",
+    divider: "divide-fuchsia-700/40",
+    hover: "hover:bg-indigo-900",
+    group: "group/tv-programmes",
+    groupHover: "group-hover/tv-programmes:fill-fuchsia-100 group-hover/tv-programmes:text-fuchsia-100",
+    description: "A searchable database of watched, currently watching, and recommended TV programmes.",
+    category: "fun",
+    projectStatus: {
+      underConstruction: false,
+      featuredProject: false,
+      archived: false
+    },
+    projectsCard: {
+      textColour: "text-fuchsia-100",
+      iconColour: "text-fuchsia-300",
+      desktopIconHeight: "lg:h-[53px]"
+    }
+  },
+  {
     name: "The Matrix",
     href: "/projects/movies-database/the-matrix",
     icon: Icon_Pill,

@@ -802,6 +802,22 @@
 			"lastUpdated": "2026-12-28"
 		},
 		{
+			"name": "TV Programmes",
+			"label": "TV Programmes",
+			"href": "/projects/tv-programmes",
+			"sitemapPriority": "0.80",
+			"border": "none",
+			"border_colour": "none",
+			"background_colour": "bg-indigo-950",
+			"before": "before:bg-fuchsia-400",
+			"hover": "none",
+			"category": "projects",
+			"mainNav": false,
+			"footerNav_1": false,
+			"footerNav_2": false,
+			"lastUpdated": "2026-12-31"
+		},
+		{
 			"name": "The Matrix",
 			"label": "The Matrix",
 			"href": "/projects/movies-database/the-matrix",
