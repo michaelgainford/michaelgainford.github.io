@@ -13,7 +13,7 @@
 					"clubNickname": "The Gunners",
 					"clubFounded": 1886,
 					"clubManager": "Mikel Arteta",
-					"clubManagerSince": 2019,
+					"clubManagerSince": "2019-12-20",
 					"clubBlurb": "Arsenal Football Club is a professional football club based in Islington, London, England that plays in the Premier League, the top flight of English football. The club has won 13 league titles, a record 14 FA Cups, two League Cups, 16 FA Community Shields, the League Centenary Trophy, one European Cup Winners' Cup, and one Inter-Cities Fairs Cup."
 				}
 			],
@@ -23,6 +23,8 @@
 					"stadiumLocation": "London, England",
 					"stadiumPostcode": "N5 1BU",
 					"stadiumCapacity": 60704,
+					"stadiumLatitude": 51.5550821,
+					"stadiumLongitude": -0.1083998,
 					"stadiumOpened": 2006
 				}
 			],
@@ -84,7 +86,7 @@
 					"clubNickname": "The Villans",
 					"clubFounded": 1874,
 					"clubManager": "Unai Emery",
-					"clubManagerSince": 2022,
+					"clubManagerSince": "01/11/2022",
 					"clubBlurb": "Aston Villa Football Club is a professional football club based in Aston, Birmingham, England. The team play in the Premier League, the top tier of English football. Founded in 1874, they have played at their home ground, Villa Park, since 1897. Aston Villa were one of the founding members of the Football League in 1888 and the Premier League in 1992. They have won the First Division seven times, the FA Cup seven times, the League Cup five times, the European Cup once, and the European Super Cup once."
 				}
 			],
@@ -94,6 +96,8 @@
 					"stadiumLocation": "Birmingham, England",
 					"stadiumPostcode": "B6 6HE",
 					"stadiumCapacity": 42788,
+					"stadiumLatitude": 52.5092177,
+					"stadiumLongitude": -1.8846897,
 					"stadiumOpened": 1897
 				}
 			],
@@ -155,6 +159,7 @@
 					"clubNickname": "The Tykes",
 					"clubFounded": 1887,
 					"clubManager": "John Hendrie (1998)",
+					"clubManagerSince": "",
 					"clubBlurb": "Barnsley Football Club is a professional association football club based in the town of Barnsley, South Yorkshire, England. The team play in the Championship, the second tier of the English football league system. Nicknamed 'the Tykes', they were founded in 1887 by Reverend Tiverton Preedy under the name Barnsley St. Peter's."
 				}
 			],
@@ -164,6 +169,8 @@
 					"stadiumLocation": "Barnsley, South Yorkshire, England",
 					"stadiumPostcode": "S70 6RA",
 					"stadiumCapacity": 23009,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": 1887
 				}
 			],
@@ -225,6 +232,7 @@
 					"clubNickname": "The Blues",
 					"clubFounded": 1875,
 					"clubManager": "John Eustace (2011)",
+					"clubManagerSince": "",
 					"clubBlurb": "Birmingham City Football Club is a professional football club in Birmingham, England. Formed in 1875 as Small Heath Alliance, it was renamed Small Heath in 1888, Birmingham in 1905, and Birmingham City in 1943. The team compete in the EFL Championship, the second tier of the English football league system."
 				}
 			],
@@ -234,6 +242,8 @@
 					"stadiumLocation": "Birmingham, England",
 					"stadiumPostcode": "B9 4RL",
 					"stadiumCapacity": 29775,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": 1906
 				}
 			],
@@ -295,6 +305,7 @@
 					"clubNickname": "Rovers",
 					"clubFounded": 1875,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Blackburn Rovers Football Club is a professional football club in Blackburn, Lancashire, England, which competes in the Championship, the second tier of the English football league system. The club was established in 1875, becoming a founding member of The Football League in 1888."
 				}
 			],
@@ -304,6 +315,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 31367,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -365,6 +378,7 @@
 					"clubNickname": "The Seasiders",
 					"clubFounded": 1887,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Blackpool Football Club is a professional association football club in the seaside town of Blackpool, Lancashire, England, which competes in League One, the third tier of English football. Founded in 1887, Blackpool's home ground since 1901 has been Bloomfield Road."
 				}
 			],
@@ -374,6 +388,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 17338,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -435,6 +451,7 @@
 					"clubNickname": "The Trotters",
 					"clubFounded": 1874,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Bolton Wanderers Football Club is a professional football club based in Horwich, Bolton, England, which competes in EFL League Two, the fourth tier of the English football league system. Founded in 1874 as Christ Church Football Club, it adopted its current name in 1877 and was a founder member of the Football League in 1888."
 				}
 			],
@@ -444,6 +461,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 28723,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -505,6 +524,7 @@
 					"clubNickname": "The Cherries",
 					"clubFounded": 1899,
 					"clubManager": "Marco Rose",
+					"clubManagerSince": "01/06/2026",
 					"clubBlurb": "A.F.C. Bournemouth is a professional football club in Bournemouth, Dorset, that plays in the Premier League, the top tier of the English football league system. Formed in 1899 as Boscombe St. John's Institute F.C., the club adopted their current name in 1972."
 				}
 			],
@@ -514,6 +534,8 @@
 					"stadiumLocation": "Dean Court, Bournemouth",
 					"stadiumPostcode": "BH7 7AF",
 					"stadiumCapacity": 11364,
+					"stadiumLatitude": 50.734592,
+					"stadiumLongitude": -1.838841,
 					"stadiumOpened": 2001
 				}
 			],
@@ -575,6 +597,7 @@
 					"clubNickname": "The Bantams",
 					"clubFounded": 1903,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Bradford City Association Football Club is a professional football club in Bradford, West Yorkshire, England. The team competes in League Two, the fourth tier of the English football league system, and play home matches at Valley Parade."
 				}
 			],
@@ -584,6 +607,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 25136,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -645,16 +670,19 @@
 					"clubNickname": "The Bees",
 					"clubFounded": 1889,
 					"clubManager": "Keith Andrews",
+					"clubManagerSince": "27/06/2025",
 					"clubBlurb": "Brentford Football Club is a professional football club based in Brentford, West London, England. They compete in the Premier League, the top tier of English football, having gained promotion via the EFL Championship play-offs in the 2020–21 season."
 				}
 			],
 			"stadiumDetails": [
 				{
-					"stadiumName": "Brentford Community Stadium",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumName": "Gtech Community Stadium",
+					"stadiumLocation": "Lionel Road, Brentford",
+					"stadiumPostcode": "TW8 0RU",
 					"stadiumCapacity": 17250,
-					"stadiumOpened": null
+					"stadiumLatitude": 51.4908044,
+					"stadiumLongitude": -0.2914089,
+					"stadiumOpened": "01/09/2020"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -715,16 +743,19 @@
 					"clubNickname": "The Seagulls",
 					"clubFounded": 1901,
 					"clubManager": "Fabian Hurzeler",
+					"clubManagerSince": "15/06/2024",
 					"clubBlurb": "Brighton & Hove Albion Football Club, commonly referred to simply as Brighton, is an English professional football club based in the city of Brighton. They compete in the Premier League, the top tier of the English football league system."
 				}
 			],
 			"stadiumDetails": [
 				{
-					"stadiumName": "Falmer Stadium",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumName": "American Express Stadium",
+					"stadiumLocation": "Village Way, Brighton and Hove",
+					"stadiumPostcode": "BN1 9BL",
 					"stadiumCapacity": 30750,
-					"stadiumOpened": null
+					"stadiumLatitude": 50.8615758,
+					"stadiumLongitude": -0.0862367,
+					"stadiumOpened": "31/05/2011"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -785,6 +816,7 @@
 					"clubNickname": "The Clarets",
 					"clubFounded": 1882,
 					"clubManager": "Scott Parker",
+					"clubManagerSince": "",
 					"clubBlurb": "Burnley Football Club is a professional association football club based in Burnley, Lancashire, England, founded in 1882. Nicknamed The Clarets, due to the dominant colour of their home shirts, they were one of the founding members of the Football League in 1888."
 				}
 			],
@@ -794,6 +826,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 21944,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -855,6 +889,7 @@
 					"clubNickname": "The Bluebirds",
 					"clubFounded": 1899,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Cardiff City Football Club is a professional association football club based in Cardiff, Wales. The team compete in the EFL Championship, the second tier of the English football league system. Founded in 1899 as Riverside A.F.C., the club changed its name to Cardiff City in 1908 and entered the Southern Football League in 1910 before joining the English Football League in 1920."
 				}
 			],
@@ -864,6 +899,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 33316,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -925,6 +962,7 @@
 					"clubNickname": "The Addicks",
 					"clubFounded": 1905,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Charlton Athletic Football Club is an English professional association football club based in Charlton, south-east London. They currently compete in the EFL Championship, the second tier of English football. The club was founded on 9 June 1905 when a number of youth clubs in south-east London, including East Street Mission and Blundell Mission, combined to form Charlton Athletic."
 				}
 			],
@@ -934,6 +972,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 27111,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -995,16 +1035,19 @@
 					"clubNickname": "The Blues",
 					"clubFounded": 1905,
 					"clubManager": "Xabi Alonso",
+					"clubManagerSince": "17/05/2026",
 					"clubBlurb": "Chelsea Football Club is an English professional football club based in Fulham, London. Founded in 1905, the club competes in the Premier League, the top division of English football. Chelsea are among England's most successful clubs, having won over thirty competitive honours, including six league titles and eight European trophies."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Stamford Bridge",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Fulham Road, London",
+					"stadiumPostcode": "SW6 1HS",
 					"stadiumCapacity": 40834,
-					"stadiumOpened": null
+					"stadiumLatitude": 51.4817274,
+					"stadiumLongitude": -0.193522,
+					"stadiumOpened": "28/04/1877"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1065,16 +1108,19 @@
 					"clubNickname": "The Sky Blues",
 					"clubFounded": 1883,
 					"clubManager": "Frank Lampard",
+					"clubManagerSince": "28/11/2024",
 					"clubBlurb": "Coventry City Football Club is a professional football club based in Coventry, West Midlands, England. The team competes in the EFL Championship, the second tier of the English football league system. The club was founded in 1883 as Singers F.C. and are nicknamed the Sky Blues because of the colour of their home strip."
 				}
 			],
 			"stadiumDetails": [
 				{
-					"stadiumName": "Ricoh Arena",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumName": "Coventry Building Society Arena",
+					"stadiumLocation": "Judds Lane, Coventry",
+					"stadiumPostcode": "CV6 6GE",
 					"stadiumCapacity": 32609,
-					"stadiumOpened": null
+					"stadiumLatitude": 52.4483513,
+					"stadiumLongitude": -1.4992096,
+					"stadiumOpened": "20/08/2005"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1134,17 +1180,20 @@
 					"clubName": "Crystal Palace",
 					"clubNickname": "The Eagles",
 					"clubFounded": 1905,
-					"clubManager": "Pierre Sage",
+					"clubManager": "Thomas Frank",
+					"clubManagerSince": "2026-11-01",
 					"clubBlurb": "Crystal Palace Football Club is a professional football club based in Selhurst, South London, England, who currently compete in the Premier League, the highest level of English football. Although their official founding date is 1905, the club claims to be a continuation of the original amateur Crystal Palace football club formed in 1861, as both were owned by the same Crystal Palace Company."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Selhurst Park",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Holmesdale Road, London",
+					"stadiumPostcode": "SE25 6PU",
 					"stadiumCapacity": 25486,
-					"stadiumOpened": null
+					"stadiumLatitude": 51.3980265,
+					"stadiumLongitude": -0.0886196,
+					"stadiumOpened": "30/09/1824"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1205,6 +1254,7 @@
 					"clubNickname": "The Rams",
 					"clubFounded": 1884,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Derby County Football Club is a professional football club based in Derby, Derbyshire, England. The club competes in the EFL Championship, the second tier of English football, and has played its home matches at Pride Park Stadium since 1997. Notable for being one of the 12 founder members of the Football League in 1888, Derby County is one of only 10 clubs to have competed in every season of the English football league system and, in 2009, was ranked 137th in the top 200 European football teams of the 20th century by the International Federation of Football History & Statistics."
 				}
 			],
@@ -1214,6 +1264,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 33597,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -1275,16 +1327,19 @@
 					"clubNickname": "The Toffees",
 					"clubFounded": 1878,
 					"clubManager": "David Moyes",
+					"clubManagerSince": "11/01/2025",
 					"clubBlurb": "Everton Football Club is a professional football club based in Liverpool, England, that competes in the Premier League, the top tier of English football. Founded in 1878, Everton has a rich history and is one of the most successful clubs in English football, having won nine league titles, five FA Cups, and one European Cup Winners' Cup. The club's home ground is Goodison Park, which has been their home since 1892. Everton is known for its passionate fan base and its long-standing rivalry with Liverpool FC, with whom they contest the Merseyside Derby."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Hill Dickinson Stadium",
-					"stadiumLocation": "Liverpool",
+					"stadiumLocation": "Regent Road, Liverpool",
 					"stadiumPostcode": "L3 0BW",
 					"stadiumCapacity": 52679,
-					"stadiumOpened": 2025
+					"stadiumLatitude": 53.4250199,
+					"stadiumLongitude": -3.0053201,
+					"stadiumOpened": "24/08/2025"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1345,16 +1400,19 @@
 					"clubNickname": "The Cottagers",
 					"clubFounded": 1879,
 					"clubManager": "Alvaro Arbeloa",
+					"clubManagerSince": "07/07/2026",
 					"clubBlurb": "Fulham Football Club is a professional football club based in Fulham, London, England. The club competes in the Premier League, the top tier of English football. Founded in 1879, Fulham is the oldest football club from London to play in the Football League. The club's home ground is Craven Cottage, which has been their home since 1896. Fulham has a rich history and has experienced various successes and challenges throughout its existence."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Craven Cottage",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Stevenage Road, London",
+					"stadiumPostcode": "SW6 6HH",
 					"stadiumCapacity": 25700,
-					"stadiumOpened": null
+					"stadiumLatitude": 51.4749036,
+					"stadiumLongitude": -0.2241827,
+					"stadiumOpened": "10/10/1896"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1415,6 +1473,7 @@
 					"clubNickname": "The Terriers",
 					"clubFounded": 1908,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Huddersfield Town Association Football Club is a professional football club in Huddersfield, West Yorkshire, England, which competes in the EFL Championship, the second tier of English football. Huddersfield became the first English club to win three successive English League titles in 1926, a feat which only three other clubs have matched."
 				}
 			],
@@ -1424,6 +1483,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 24500,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -1485,6 +1546,7 @@
 					"clubNickname": "The Tigers",
 					"clubFounded": 1904,
 					"clubManager": "Sergej Jakirović",
+					"clubManagerSince": "11/06/2025",
 					"clubBlurb": "Hull City Association Football Club is a professional football club in Hull, East Riding of Yorkshire, England. Founded in 1904, the club plays in the Championship, the second tier of English football."
 				}
 			],
@@ -1494,7 +1556,9 @@
 					"stadiumLocation": "Hull",
 					"stadiumPostcode": "HU3 6HU",
 					"stadiumCapacity": 25586,
-					"stadiumOpened": 2002
+					"stadiumLatitude": 53.7459214,
+					"stadiumLongitude": -0.3706354,
+					"stadiumOpened": "18/12/2002"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1554,17 +1618,20 @@
 					"clubName": "Ipswich Town",
 					"clubNickname": "The Tractor Boys",
 					"clubFounded": 1878,
-					"clubManager": "Gary O'Neil",
+					"clubManager": "Sone Aluko",
+					"clubManagerSince": "20/12/2026",
 					"clubBlurb": "Ipswich Town Football Club is a professional association football club based in Ipswich, Suffolk, England. They play in League One, the third tier of the English football league system, having last appeared in the second tier, the Championship, in 2019."
 				}
 			],
 			"stadiumDetails": [
 				{
-					"stadiumName": "Portman Road",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumName": "Portman Road Stadium",
+					"stadiumLocation": "Portmand Road, Ipswich",
+					"stadiumPostcode": "IP1 2DA",
 					"stadiumCapacity": 30311,
-					"stadiumOpened": null
+					"stadiumLatitude": 52.0549794,
+					"stadiumLongitude": 1.1424965,
+					"stadiumOpened": "01/06/1884"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1625,16 +1692,19 @@
 					"clubNickname": "The Whites",
 					"clubFounded": 1919,
 					"clubManager": "Daniel Farke",
+					"clubManagerSince": "04/07/2023",
 					"clubBlurb": "Leeds United Football Club is a professional football club in Leeds, West Yorkshire, England. The club was formed in 1919 following the disbanding of Leeds City by the Football League and took over their Elland Road stadium. They play in the Championship, the second tier of English football."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Elland Road",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Elland Road, Beeston, Leeds",
+					"stadiumPostcode": "LS11 0ES",
 					"stadiumCapacity": 40169,
-					"stadiumOpened": null
+					"stadiumLatitude": 53.7778193,
+					"stadiumLongitude": -1.5747195,
+					"stadiumOpened": "01/06/1897"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1695,6 +1765,7 @@
 					"clubNickname": "The Foxes",
 					"clubFounded": 1884,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Leicester City Football Club is a professional football club based in Leicester, England. The club competes in the Premier League, the top tier of England's football league system, and plays its home matches at the King Power Stadium."
 				}
 			],
@@ -1704,6 +1775,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 32312,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -1765,16 +1838,19 @@
 					"clubNickname": "The Reds",
 					"clubFounded": 1892,
 					"clubManager": "Andoni Iraola",
+					"clubManagerSince": "",
 					"clubBlurb": "Liverpool Football Club is a professional football club in Liverpool, England, that competes in the Premier League, the top tier of English football. Domestically, the club has won nineteen League titles, seven FA Cups, a record eight League Cups, and fifteen FA Community Shields."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Anfield",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Anfield Road, Liverpool",
+					"stadiumPostcode": "L4 0TH",
 					"stadiumCapacity": 53394,
-					"stadiumOpened": null
+					"stadiumLatitude": 53.4308467,
+					"stadiumLongitude": -2.9633923,
+					"stadiumOpened": "01/06/1884"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1835,6 +1911,7 @@
 					"clubNickname": "The Hatters",
 					"clubFounded": 1885,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Luton Town Football Club is a professional association football club based in the town of Luton, Bedfordshire, England, that competes in the Championship, the second tier of the English football league system. Founded in 1885, it is nicknamed 'the Hatters' and affiliated to the Bedfordshire County Football Association."
 				}
 			],
@@ -1844,6 +1921,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 10356,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -1905,16 +1984,19 @@
 					"clubNickname": "The Citizens",
 					"clubFounded": 1880,
 					"clubManager": "Enzo Maresca",
+					"clubManagerSince": "29/06/2026",
 					"clubBlurb": "Manchester City Football Club is an English football club based in Manchester that competes in the Premier League, the top flight of English football. Founded in 1880 as St. Mark's, it became Ardwick Association Football Club in 1887 and Manchester City in 1894."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Etihad Stadium",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Etihad Campus, Manchester",
+					"stadiumPostcode": "M11 3FF",
 					"stadiumCapacity": 55017,
-					"stadiumOpened": null
+					"stadiumLatitude": 53.4831666,
+					"stadiumLongitude": -2.2029485,
+					"stadiumOpened": "25/07/2002"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -1974,17 +2056,20 @@
 					"clubName": "Manchester United",
 					"clubNickname": "The Red Devils",
 					"clubFounded": 1878,
-					"clubManager": "Michael Carrick",
+					"clubManager": "Mauricio Pochettino",
+					"clubManagerSince": "18/11/2026",
 					"clubBlurb": "Manchester United Football Club is a professional football club based in Old Trafford, Greater Manchester, England, that competes in the Premier League, the top flight of English football. Nicknamed 'the Red Devils', the club was founded as Newton Heath LYR Football Club in 1878, changed its name to Manchester United in 1902 and moved to its current stadium, Old Trafford, in 1910."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Old Trafford",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Stretford, Manchester",
+					"stadiumPostcode": "M16 0RA",
 					"stadiumCapacity": 74879,
-					"stadiumOpened": 1910
+					"stadiumLatitude": 53.4630621,
+					"stadiumLongitude": -2.293915,
+					"stadiumOpened": "19/02/1910"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -2045,6 +2130,7 @@
 					"clubNickname": "The Boro",
 					"clubFounded": 1876,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Middlesbrough Football Club is a professional football club based in Middlesbrough, North Yorkshire, England, that competes in the EFL Championship, the second tier of English football. Formed in 1876, they have played at the Riverside Stadium since 1995, their third ground since turning professional in 1889."
 				}
 			],
@@ -2054,6 +2140,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 34500,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2115,16 +2203,19 @@
 					"clubNickname": "The Magpies",
 					"clubFounded": 1892,
 					"clubManager": "Matthias Jaissle",
+					"clubManagerSince": "05/08/2026",
 					"clubBlurb": "Newcastle United Football Club is an English professional football club based in Newcastle upon Tyne, Tyne and Wear, that plays in the Premier League, the top flight of English football. Founded in 1892 by the merger of Newcastle East End and Newcastle West End, they have played at St James' Park since."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "St James' Park",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Barrack Road, Newcastle upon Tyne",
+					"stadiumPostcode": "NE1 4ST",
 					"stadiumCapacity": 52389,
-					"stadiumOpened": null
+					"stadiumLatitude": 54.9755533,
+					"stadiumLongitude": -1.6242033,
+					"stadiumOpened": "01/06/1892"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -2185,6 +2276,7 @@
 					"clubNickname": "The Canaries",
 					"clubFounded": 1902,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Norwich City Football Club is an English professional football club based in Norwich, Norfolk, that competes in the EFL Championship, the second tier of English football. The club was founded in 1902. Since 1935, Norwich have played their home games at Carrow Road and have a long-standing and fierce rivalry with East Anglian rivals Ipswich Town, with whom they have contested the East Anglian derby 134 times since 1902."
 				}
 			],
@@ -2194,6 +2286,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 27244,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2255,16 +2349,19 @@
 					"clubNickname": "The Reds",
 					"clubFounded": 1865,
 					"clubManager": "Oliver Glasner",
+					"clubManagerSince": "06/07/2026",
 					"clubBlurb": "Nottingham Forest Football Club is a professional football club based in West Bridgford, Nottinghamshire, England. The club was founded in 1865 and has been playing its home matches at the City Ground since 1898. They are currently competing in the EFL Championship, the second tier of the English football league system."
 				}
 			],
 			"stadiumDetails": [
 				{
-					"stadiumName": "City Ground",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumName": "The City Ground",
+					"stadiumLocation": "West Bridgford, Nottingham",
+					"stadiumPostcode": "NG2 5FJ",
 					"stadiumCapacity": 30576,
-					"stadiumOpened": null
+					"stadiumLatitude": 52.9399498,
+					"stadiumLongitude": -1.1354471,
+					"stadiumOpened": "03/09/1898"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -2325,6 +2422,7 @@
 					"clubNickname": "The Latics",
 					"clubFounded": 1895,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Oldham Athletic Association Football Club is a professional football club in Oldham, Greater Manchester, England. The team compete in League Two, the fourth tier of the English football league system, and play home matches at Boundary Park. Known as the 'Latics', they traditionally play in blue shirts."
 				}
 			],
@@ -2334,6 +2432,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 13500,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2395,6 +2495,7 @@
 					"clubNickname": "Pompey",
 					"clubFounded": 1898,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Portsmouth Football Club is an English professional football club in Portsmouth, Hampshire, which currently plays in EFL League One, the third tier of English football. The club was founded on 5 April 1898 and home matches are played at Fratton Park. The club has been champions of England twice, in 1949 and 1950."
 				}
 			],
@@ -2404,6 +2505,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 21100,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2465,6 +2568,7 @@
 					"clubNickname": "The Hoops",
 					"clubFounded": 1882,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Queens Park Rangers Football Club, commonly abbreviated to QPR, is a professional association football club based in White City, London. The team currently competes in the EFL Championship, the second tier of English football. They were founded in 1882 and their home ground is Loftus Road."
 				}
 			],
@@ -2474,6 +2578,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 18439,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2535,6 +2641,7 @@
 					"clubNickname": "The Royals",
 					"clubFounded": 1871,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Reading Football Club is a professional association football club based in Reading, Berkshire, England. The team play in the Championship, the second tier of English football. The club played at Elm Park for 102 years between 1896 and 1998. The club moved to the new Madejski Stadium in 1998."
 				}
 			],
@@ -2544,6 +2651,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 24161,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2605,6 +2714,7 @@
 					"clubNickname": "The Blades",
 					"clubFounded": 1889,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Sheffield United Football Club is a professional football club in Sheffield, South Yorkshire, England, which competes in the Premier League, the top division of English football. They formed in 1889, as an offshoot of Sheffield United Cricket Club, and are nicknamed 'The Blades' due to Sheffield's history of steel production."
 				}
 			],
@@ -2614,6 +2724,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 32702,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2675,6 +2787,7 @@
 					"clubNickname": "The Owls",
 					"clubFounded": 1867,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Sheffield Wednesday Football Club is a professional association football club based in Sheffield, South Yorkshire, England. The team competes in the Championship, the second tier of the English football league system. Formed as an offshoot of The Wednesday Cricket Club in 1867, they went by the name of The Wednesday Football Club until changing to Sheffield Wednesday in 1929."
 				}
 			],
@@ -2684,6 +2797,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 39812,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2745,6 +2860,7 @@
 					"clubNickname": "The Saints",
 					"clubFounded": 1885,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Southampton Football Club is a professional football club based in Southampton, Hampshire, England, which plays in the Premier League, the top tier of English football. Their home ground since 2001 has been St Mary's Stadium, before which they were based at The Dell."
 				}
 			],
@@ -2754,6 +2870,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 32384,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2815,6 +2933,7 @@
 					"clubNickname": "The Potters",
 					"clubFounded": 1863,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Stoke City Football Club is an English professional football club based in Stoke-on-Trent, Staffordshire. Founded as Stoke Ramblers in 1863, the club changed its name to Stoke in 1878 and then to Stoke City in 1925 after Stoke-on-Trent was granted city status."
 				}
 			],
@@ -2824,6 +2943,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 30089,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -2885,16 +3006,19 @@
 					"clubNickname": "The Black Cats",
 					"clubFounded": 1879,
 					"clubManager": "Regis Le Bris",
+					"clubManagerSince": "01/07/2024",
 					"clubBlurb": "Sunderland Association Football Club is an English professional football club based in the city of Sunderland, Tyne and Wear. Sunderland play in League One, the third tier of English football. Since its formation in 1879, the club has won six top-flight titles, a total only bettered by five other clubs, and has finished runners-up five times."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Stadium of Light",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "Monkwearmouth, Sunderland",
+					"stadiumPostcode": "SR5 1SU",
 					"stadiumCapacity": 49000,
-					"stadiumOpened": null
+					"stadiumLatitude": 54.914431,
+					"stadiumLongitude": -1.3907482,
+					"stadiumOpened": "30/07/1997"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -2955,6 +3079,7 @@
 					"clubNickname": "The Swans",
 					"clubFounded": 1912,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Swansea City Association Football Club is a Welsh professional football club based in Swansea, Wales that plays in the Championship, the second tier of English football. The club was founded in 1912 as Swansea Town and joined the Football League in 1921."
 				}
 			],
@@ -2964,6 +3089,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 21088,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -3025,6 +3152,7 @@
 					"clubNickname": "The Robins",
 					"clubFounded": 1879,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Swindon Town Football Club is a professional football club based in Swindon, Wiltshire, England. The team currently competes in League Two, the fourth tier of the English football league system. The club has played home matches at the County Ground since 1896, which now boasts a capacity of 15,728."
 				}
 			],
@@ -3034,6 +3162,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 15728,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -3095,16 +3225,19 @@
 					"clubNickname": "Spurs",
 					"clubFounded": 1882,
 					"clubManager": "Roberto De Zerbi",
+					"clubManagerSince": "31/03/2026",
 					"clubBlurb": "Tottenham Hotspur Football Club, commonly referred to as Tottenham or Spurs, is an English professional football club in Tottenham, London, that competes in the Premier League. Tottenham Hotspur Stadium has been the club's home ground since April 2019, replacing their former home of White Hart Lane, which had been demolished to make way for the new stadium on the same site."
 				}
 			],
 			"stadiumDetails": [
 				{
 					"stadiumName": "Tottenham Hotspur Stadium",
-					"stadiumLocation": "",
-					"stadiumPostcode": "",
+					"stadiumLocation": "High Road, London",
+					"stadiumPostcode": "N17 0BX",
 					"stadiumCapacity": 62062,
-					"stadiumOpened": null
+					"stadiumLatitude": 51.6042569,
+					"stadiumLongitude": -0.0687832,
+					"stadiumOpened": "03/04/2019"
 				}
 			],
 			"leaguePerformanceDetails": [
@@ -3165,6 +3298,7 @@
 					"clubNickname": "The Hornets",
 					"clubFounded": 1881,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Watford Football Club is a professional football club based in Watford, Hertfordshire, England, that plays in the Premier League, the highest level in the English football league system. Founded in 1898 by the amalgamation of West Herts and Watford St. Mary's."
 				}
 			],
@@ -3174,6 +3308,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 22200,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -3235,6 +3371,7 @@
 					"clubNickname": "The Baggies",
 					"clubFounded": 1878,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "West Bromwich Albion Football Club is a professional football club based in West Bromwich, West Midlands, England. They currently play in the Championship, the second tier of English football. The club was formed in 1878 and has played at its home ground, The Hawthorns, since 1900."
 				}
 			],
@@ -3244,6 +3381,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 26800,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -3305,6 +3444,7 @@
 					"clubNickname": "The Hammers",
 					"clubFounded": 1895,
 					"clubManager": "Nuno Espirito Santo",
+					"clubManagerSince": "",
 					"clubBlurb": "West Ham United Football Club is a professional football club based in Stratford, East London, England that competes in the Premier League, the top tier of English football. The club plays at the London Stadium, having moved from their former home, the Boleyn Ground, in 2016."
 				}
 			],
@@ -3314,6 +3454,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 60000,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -3375,6 +3517,7 @@
 					"clubNickname": "The Latics",
 					"clubFounded": 1932,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Wigan Athletic Football Club is a professional football club in Wigan, Greater Manchester, England, which competes in the EFL Championship, the second tier of the English football league system. Founded in 1932, the club have played at the DW Stadium since 1999, sharing the stadium with rugby league club Wigan Warriors."
 				}
 			],
@@ -3384,6 +3527,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 25133,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -3445,6 +3590,7 @@
 					"clubNickname": "The Dons",
 					"clubFounded": 1889,
 					"clubManager": "",
+					"clubManagerSince": "",
 					"clubBlurb": "Wimbledon Football Club was an English football club formed in Wimbledon, south-west London, in 1889 and based at Plough Lane from 1912 to 1991. Founded as Wimbledon Old Centrals, the club were a non-League team for most of their history."
 				}
 			],
@@ -3454,6 +3600,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 9000,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
@@ -3515,6 +3663,7 @@
 					"clubNickname": "Wolves",
 					"clubFounded": 1877,
 					"clubManager": "Rob Edwards",
+					"clubManagerSince": "",
 					"clubBlurb": "Wolverhampton Wanderers Football Club, commonly known as Wolves, is a professional association football club based in Wolverhampton, West Midlands, England. Formed as St. Luke's F.C. in 1877, they have played at Molineux Stadium since 1889 and compete in the Premier League, the top tier of English football, after winning the 2017–18 EFL Championship."
 				}
 			],
@@ -3524,6 +3673,8 @@
 					"stadiumLocation": "",
 					"stadiumPostcode": "",
 					"stadiumCapacity": 32050,
+					"stadiumLatitude": null,
+					"stadiumLongitude": null,
 					"stadiumOpened": null
 				}
 			],
