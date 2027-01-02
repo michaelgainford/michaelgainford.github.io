@@ -87,7 +87,7 @@ const dataForAllProjects = [
     description: "A planning hub for the 2028 European Championships.",
     category: "football",
     projectStatus: {
-      underConstruction: false,
+      underConstruction: true,
       featuredProject: false,
       archived: false
     },
@@ -183,7 +183,7 @@ const dataForAllProjects = [
     description: "A searchable database of watched, currently watching, and recommended TV programmes.",
     category: "fun",
     projectStatus: {
-      underConstruction: false,
+      underConstruction: true,
       featuredProject: false,
       archived: false
     },
@@ -388,7 +388,7 @@ const dataForAllProjects = [
     description: "A project about the countries of the world.",
     category: "geography",
     projectStatus: {
-      underConstruction: true,
+      underConstruction: false,
       featuredProject: true,
       archived: false
     },

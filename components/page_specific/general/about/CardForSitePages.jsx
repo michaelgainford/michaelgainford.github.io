@@ -1,6 +1,9 @@
+"use client";
+
 import Link from "next/link";
 import { sharedHeadingStyles } from "@/variables/Styles";
 import SitePagesData from "@/data/data_for__site_pages.json";
+import { useVesperGate } from "./VesperGate";
 
 function buildPageTree(pages) {
 	const nodes = pages.map((page) => ({ ...page, children: [] }));
@@ -65,7 +68,10 @@ function PageTreeList({ nodes }) {
 }
 
 export default function Component_SitePages() {
-	const categories = SitePagesData.categories;
+	const { isOpen } = useVesperGate();
+	const categories = SitePagesData.categories.filter(
+		(category) => category.name !== "Pigeon (Admin)" || isOpen
+	);
 
 	return (
 		<div

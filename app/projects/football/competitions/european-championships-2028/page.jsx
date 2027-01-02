@@ -32,7 +32,7 @@ export default function Page_EuropeanChampionships2028() {
 		<div className={`${globalPageStyles} bg-linear-to-b from-blue-950 via-indigo-950 to-slate-950 text-slate-100 [&>footer]:text-slate-100 [&>header]:text-white`}>
 			<Header />
 			<main className={globalWrapperFixedWidth}>
-				<H1 text="European Championships 2028" />
+				<H1 text="European Championships 2028" other_classes="mb-8!" />
 				<section className="mb-8 rounded-2xl border border-white/15 bg-gradient-to-r from-blue-500/20 via-indigo-400/15 to-violet-500/15 p-6 shadow-2xl shadow-blue-950/30 lg:p-8">
 					<div className="grid grid-cols-1 gap-6 lg:grid-cols-3 lg:items-center">
 						<div className="lg:col-span-2">
