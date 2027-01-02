@@ -1065,6 +1065,7 @@
             "genre": "Action",
             "duration": 136,
             "watched": true,
+            "dateWatched": "2026-05-02",
             "ageRating": "15",
             "featured": false,
             "migacriticScore": {
@@ -1082,6 +1083,7 @@
             "genre": "Action",
             "duration": 138,
             "watched": true,
+            "dateWatched": "2026-05-09",
             "ageRating": "15",
             "featured": false,
             "migacriticScore": {
@@ -1099,6 +1101,7 @@
             "genre": "Action",
             "duration": 129,
             "watched": true,
+            "dateWatched": "2026-05-16",
             "ageRating": "15",
             "featured": false,
             "migacriticScore": {
@@ -1762,6 +1765,7 @@
             "genre": "Action",
             "duration": 126,
             "watched": true,
+            "dateWatched": "2024-01-13",
             "ageRating": "12",
             "featured": false,
             "migacriticScore": {
@@ -1779,6 +1783,7 @@
             "genre": "Action",
             "duration": 121,
             "watched": true,
+            "dateWatched": "2024-02-17",
             "ageRating": "12",
             "featured": false,
             "migacriticScore": {
@@ -1796,6 +1801,7 @@
             "genre": "Action",
             "duration": 125,
             "watched": true,
+            "dateWatched": "2024-03-02",
             "ageRating": "12",
             "featured": false,
             "migacriticScore": {
@@ -1957,23 +1963,6 @@
             }
         },
         {
-            "id": 116,
-            "title": "Indiana Jones and the Last Crusade",
-            "image": "/movies-images/indiana-jones-and-the-last-crusade.webp",
-            "imdb_url": "https://www.imdb.com/title/tt0097576/",
-            "description": "In 1938, after his father goes missing while pursuing the Holy Grail, Indiana Jones finds himself up against",
-            "year": 1989,
-            "genre": "Action",
-            "duration": 127,
-            "watched": false,
-            "ageRating": "12",
-            "featured": false,
-            "migacriticScore": {
-                "B": "N/A",
-                "D": "N/A"
-            }
-        },
-        {
             "id": 117,
             "title": "The Dark Knight Rises",
             "image": "/movies-images/the-dark-knight-rises.webp",
@@ -2102,6 +2091,7 @@
             "genre": "Drama",
             "duration": 142,
             "watched": true,
+            "dateWatched": "2024-10-29",
             "ageRating": "15",
             "featured": false,
             "migacriticScore": {
@@ -2204,6 +2194,7 @@
             "genre": "Crime",
             "duration": 106,
             "watched": true,
+            "dateWatched": "2026-07-04",
             "ageRating": "18",
             "featured": false,
             "migacriticScore": {
@@ -2276,7 +2267,7 @@
             "featured": false,
             "dateWatched": "2026-12-26",
             "migacriticScore": {
-                "B": "N/A",
+                "B": "9",
                 "D": "9"
             }
         },
@@ -2341,6 +2332,7 @@
             "genre": "Comedy",
             "duration": 95,
             "watched": true,
+            "dateWatched": "2025-06-07",
             "ageRating": "12",
             "featured": false,
             "migacriticScore": {
@@ -2358,6 +2350,7 @@
             "genre": "Comedy",
             "duration": 95,
             "watched": true,
+            "dateWatched": "2025-06-21",
             "ageRating": "12",
             "featured": false,
             "migacriticScore": {
@@ -2375,6 +2368,7 @@
             "genre": "Comedy",
             "duration": 94,
             "watched": true,
+            "dateWatched": "2025-07-12",
             "ageRating": "12",
             "featured": false,
             "migacriticScore": {
@@ -2681,6 +2675,7 @@
             "genre": "Action",
             "duration": 127,
             "watched": true,
+            "dateWatched": "2026-07-18",
             "ageRating": "15",
             "featured": false,
             "migacriticScore": {
@@ -2715,6 +2710,7 @@
             "genre": "Action",
             "duration": 101,
             "watched": true,
+            "dateWatched": "2026-08-08",
             "ageRating": "15",
             "featured": false,
             "migacriticScore": {

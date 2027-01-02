@@ -93,6 +93,11 @@
           "name": "World Cup 2026",
           "href": "/projects/football/competitions/world-cup-2026",
           "description": "FIFA World Cup 2026 information"
+        },
+        {
+          "name": "European Championships 2028",
+          "href": "/projects/football/competitions/european-championships-2028",
+          "description": "European Championships 2028 tournament information"
         }
       ]
     },
@@ -125,6 +130,18 @@
           "name": "The Matrix",
           "href": "/projects/movies-database/the-matrix",
           "description": "The Matrix movie information"
+        }
+      ]
+    },
+    {
+      "name": "TV Programmes",
+      "description": "TV programme database and information",
+      "icon": "📺",
+      "pages": [
+        {
+          "name": "TV Programmes",
+          "href": "/projects/tv-programmes",
+          "description": "Watched, currently watching, and recommended television programmes"
         }
       ]
     },

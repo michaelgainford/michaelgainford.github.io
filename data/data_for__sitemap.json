@@ -61,51 +61,6 @@
 			"lastUpdated": "2025-01-19"
 		},
 		{
-			"name": "Site Maintenance",
-			"label": "Site Maintenance",
-			"href": "/pigeon",
-			"category": "general",
-			"border_colour": "border-slate-700",
-			"background_colour": "bg-slate-950",
-			"before": "before:bg-amber-500",
-			"hover": "hover:bg-slate-950",
-			"mainNav": false,
-			"footerNav_1": false,
-			"footerNav_2": false,
-			"lastUpdated": "2025-01-19",
-			"isPublic": false
-		},
-		{
-			"name": "Site Maintenance Tracker",
-			"label": "Site Maintenance Tracker",
-			"href": "/pigeon/site-maintenance-tracker",
-			"category": "general",
-			"border_colour": "border-slate-700",
-			"background_colour": "bg-slate-950",
-			"before": "before:bg-amber-500",
-			"hover": "hover:bg-slate-950",
-			"mainNav": false,
-			"footerNav_1": false,
-			"footerNav_2": false,
-			"lastUpdated": "2025-02-23",
-			"isPublic": false
-		},
-		{
-			"name": "Wishlist",
-			"label": "Wishlist",
-			"href": "/pigeon/wip/wishlist",
-			"category": "general",
-			"border_colour": "border-slate-700",
-			"background_colour": "bg-slate-950",
-			"before": "before:bg-amber-500",
-			"hover": "hover:bg-slate-950",
-			"mainNav": false,
-			"footerNav_1": false,
-			"footerNav_2": false,
-			"lastUpdated": "2026-10-25",
-			"isPublic": false
-		},
-		{
 			"name": "All Projects",
 			"label": "All Projects",
 			"href": "/projects",
@@ -167,7 +122,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Aston Villa",
@@ -177,7 +132,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Barnsley",
@@ -237,7 +192,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Bradford City",
@@ -257,7 +212,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Brighton & Hove Albion",
@@ -267,7 +222,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Burnley",
@@ -307,7 +262,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Coventry City",
@@ -317,7 +272,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Crystal Palace",
@@ -327,7 +282,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Derby County",
@@ -347,7 +302,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Fulham",
@@ -357,7 +312,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Huddersfield Town",
@@ -377,7 +332,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Ipswich Town",
@@ -387,7 +342,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Leeds United",
@@ -397,7 +352,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Leicester City",
@@ -417,7 +372,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Luton Town",
@@ -437,7 +392,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Manchester United",
@@ -447,7 +402,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Middlesbrough",
@@ -467,7 +422,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Norwich City",
@@ -487,7 +442,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Oldham Athletic",
@@ -577,7 +532,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Swansea City",
@@ -607,7 +562,7 @@
 			"mainNav": false,
 			"footerNav_1": false,
 			"footerNav_2": false,
-			"lastUpdated": "2026-11-23"
+			"lastUpdated": "2027-01-01"
 		},
 		{
 			"name": "EPL - Watford",
@@ -712,6 +667,17 @@
 			"lastUpdated": "2026-08-09"
 		},
 		{
+			"name": "European Championships 2028",
+			"label": "European Championships 2028",
+			"href": "/projects/football/competitions/european-championships-2028",
+			"sitemapPriority": "0.80",
+			"category": "projects",
+			"mainNav": false,
+			"footerNav_1": false,
+			"footerNav_2": false,
+			"lastUpdated": "2026-12-31"
+		},
+		{
 			"name": "Fortnite",
 			"label": "Fortnite",
 			"href": "/projects/gaming/fortnite",
@@ -789,6 +755,22 @@
 			"footerNav_1": false,
 			"footerNav_2": true,
 			"lastUpdated": "2026-12-28"
+		},
+		{
+			"name": "TV Programmes",
+			"label": "TV Programmes",
+			"href": "/projects/tv-programmes",
+			"sitemapPriority": "0.80",
+			"border": "none",
+			"border_colour": "none",
+			"background_colour": "bg-indigo-950",
+			"before": "before:bg-fuchsia-400",
+			"hover": "none",
+			"category": "projects",
+			"mainNav": false,
+			"footerNav_1": false,
+			"footerNav_2": false,
+			"lastUpdated": "2026-12-31"
 		},
 		{
 			"name": "The Matrix",
