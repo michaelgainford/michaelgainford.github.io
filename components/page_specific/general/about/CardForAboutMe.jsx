@@ -1,9 +1,14 @@
+"use client";
+
 import Image from "next/image";
 import { sharedHeadingStyles } from "@/variables/Styles";
 import Button from "@/components/buttons/Button";
 import { urlForMyCredlyPage } from "@/variables/Paths";
+import { useVesperGate } from "./VesperGate";
 
 export default function Component_CardAboutMe() {
+	const { advancePhase } = useVesperGate();
+
 	return (
 		<div
 			data-card="about-me"
@@ -58,16 +63,24 @@ export default function Component_CardAboutMe() {
 					</div>
 				</div>
 				<div className="mx-auto w-full max-w-lg">
-					<Image
-						src="/illustrations/developer-at-work.svg"
-						alt="Illustration of a developer working at a laptop"
-						width={640}
-						height={520}
-						sizes="(max-width: 1024px) 90vw, 40vw"
-						unoptimized
-						loading="eager"
-						className="h-auto w-full"
-					/>
+					<button
+						type="button"
+						data-vesper-gate
+						onClick={advancePhase}
+						aria-label="Developer illustration"
+						className="block w-full cursor-pointer rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-slate-300"
+					>
+						<Image
+							src="/illustrations/developer-at-work.svg"
+							alt=""
+							width={640}
+							height={520}
+							sizes="(max-width: 1024px) 90vw, 40vw"
+							unoptimized
+							loading="eager"
+							className="h-auto w-full"
+						/>
+					</button>
 				</div>
 			</div>
 		</div>

@@ -1,0 +1,28 @@
+{
+	"Euro2028Teams": [
+		{ "name": "TBD Qualifier A1", "flag": "/country-flags/eu.svg", "group": "A", "groupSeeding": 1, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier A2", "flag": "/country-flags/eu.svg", "group": "A", "groupSeeding": 2, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier A3", "flag": "/country-flags/eu.svg", "group": "A", "groupSeeding": 3, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier A4", "flag": "/country-flags/eu.svg", "group": "A", "groupSeeding": 4, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier B1", "flag": "/country-flags/eu.svg", "group": "B", "groupSeeding": 1, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier B2", "flag": "/country-flags/eu.svg", "group": "B", "groupSeeding": 2, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier B3", "flag": "/country-flags/eu.svg", "group": "B", "groupSeeding": 3, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier B4", "flag": "/country-flags/eu.svg", "group": "B", "groupSeeding": 4, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier C1", "flag": "/country-flags/eu.svg", "group": "C", "groupSeeding": 1, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier C2", "flag": "/country-flags/eu.svg", "group": "C", "groupSeeding": 2, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier C3", "flag": "/country-flags/eu.svg", "group": "C", "groupSeeding": 3, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier C4", "flag": "/country-flags/eu.svg", "group": "C", "groupSeeding": 4, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier D1", "flag": "/country-flags/eu.svg", "group": "D", "groupSeeding": 1, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier D2", "flag": "/country-flags/eu.svg", "group": "D", "groupSeeding": 2, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier D3", "flag": "/country-flags/eu.svg", "group": "D", "groupSeeding": 3, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier D4", "flag": "/country-flags/eu.svg", "group": "D", "groupSeeding": 4, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier E1", "flag": "/country-flags/eu.svg", "group": "E", "groupSeeding": 1, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier E2", "flag": "/country-flags/eu.svg", "group": "E", "groupSeeding": 2, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier E3", "flag": "/country-flags/eu.svg", "group": "E", "groupSeeding": 3, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier E4", "flag": "/country-flags/eu.svg", "group": "E", "groupSeeding": 4, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier F1", "flag": "/country-flags/eu.svg", "group": "F", "groupSeeding": 1, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier F2", "flag": "/country-flags/eu.svg", "group": "F", "groupSeeding": 2, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier F3", "flag": "/country-flags/eu.svg", "group": "F", "groupSeeding": 3, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 },
+		{ "name": "TBD Qualifier F4", "flag": "/country-flags/eu.svg", "group": "F", "groupSeeding": 4, "played": 0, "won": 0, "drew": 0, "lost": 0, "goalsFor": 0, "goalsAgainst": 0 }
+	]
+}

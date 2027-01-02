@@ -6,6 +6,7 @@ import PremierLeagueBreadcrumbs from "@/components/projects/english-premier-leag
 import { premierLeagueHubUrl, premierLeagueYears } from "@/variables/ProjectPremierLeague";
 import ClubFinishesChart from "@/components/projects/english-premier-league/ClubFinishesChart";
 import PremierLeagueDataJSON from "@/data/data_for__englishpremierleague.json";
+import SitemapDataJSON from "@/data/data_for__sitemap.json";
 import { globalPageStyles } from "@/variables/Styles";
 
 function DisclosureCaret() {
@@ -13,6 +14,31 @@ function DisclosureCaret() {
 		<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="size-6 shrink-0 text-epl-700 transition-transform duration-200 group-open:rotate-180">
 			<path d="M6 9l6 6 6-6" />
 		</svg>
+	);
+}
+
+function ManagerSince({ manager, since }) {
+	return (
+		<span className="inline-flex items-center gap-1.5">
+			<span>{manager}</span>
+			<span className="relative inline-flex">
+				<button
+					type="button"
+					aria-label={`${manager}, since ${since}`}
+					className="peer inline-flex cursor-help rounded-full text-slate-400 transition-colors hover:text-epl-700 focus-visible:text-epl-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-epl-700"
+				>
+					<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4">
+						<circle cx="12" cy="12" r="9" />
+						<path d="M12 11v5" />
+						<path d="M12 8h.01" />
+					</svg>
+				</button>
+				<span role="tooltip" className="pointer-events-none absolute bottom-full left-1/2 z-10 mb-2 w-max max-w-48 -translate-x-1/2 rounded-md bg-epl-900 px-2.5 py-1.5 text-center text-xs font-medium text-white opacity-0 shadow-lg transition-opacity peer-focus-visible:opacity-100 peer-hover:opacity-100">
+					Manager since {since}
+					<span className="absolute left-1/2 top-full -translate-x-1/2 border-4 border-transparent border-t-epl-900" />
+				</span>
+			</span>
+		</span>
 	);
 }
 
@@ -40,6 +66,14 @@ export default async function ClubPage({ params }) {
 
 	const clubsDir = "/football/premier-league/club-logos";
 	const logoSrc = `${clubsDir}/${club.clubLogoSlug}.svg`;
+	const sitemapPage = SitemapDataJSON.Pages.find(
+		(page) =>
+			page.href ===
+			`${premierLeagueHubUrl}/all-clubs/${club.clubLogoSlug}`
+	);
+	const lastUpdated = sitemapPage?.lastUpdated
+		? sitemapPage.lastUpdated.split("-").reverse().join("/")
+		: null;
 
 	const splitSeasonObject = Array.isArray(club.premierLeagueSeasonsSplit) && club.premierLeagueSeasonsSplit.length > 0
 		? club.premierLeagueSeasonsSplit[0]
@@ -112,12 +146,19 @@ export default async function ClubPage({ params }) {
 		);
 	const cardClass =
 		"rounded-xl border border-slate-200 bg-gradient-to-b from-white to-slate-50 p-4 shadow-sm";
+	const stadiumDetails =
+		Array.isArray(club.stadiumDetails) && club.stadiumDetails.length > 0
+			? club.stadiumDetails[0]
+			: null;
+	const stadiumGoogleMapsUrl =
+		Number.isFinite(stadiumDetails?.stadiumLatitude) &&
+		Number.isFinite(stadiumDetails?.stadiumLongitude)
+			? `https://www.google.com/maps/search/?api=1&query=${stadiumDetails.stadiumLatitude},${stadiumDetails.stadiumLongitude}`
+			: null;
 	const capacityValue = (() => {
 		const rawCap =
-			Array.isArray(club.stadiumDetails) &&
-			club.stadiumDetails.length > 0 &&
-			club.stadiumDetails[0].stadiumCapacity
-				? club.stadiumDetails[0].stadiumCapacity
+			stadiumDetails?.stadiumCapacity
+				? stadiumDetails.stadiumCapacity
 				: club.stadiumCapacity;
 		if (typeof rawCap === "number") return rawCap.toLocaleString();
 		if (typeof rawCap === "string" && !isNaN(Number(rawCap))) return Number(rawCap).toLocaleString();
@@ -129,6 +170,25 @@ export default async function ClubPage({ params }) {
 		club.clubDetails[0].clubBlurb
 			? club.clubDetails[0].clubBlurb
 			: club.clubBlurb;
+	const clubDetails =
+		Array.isArray(club.clubDetails) && club.clubDetails.length > 0
+			? club.clubDetails[0]
+			: null;
+	const clubManager = clubDetails?.clubManager || club.manager || "N/A";
+	const clubManagerSince = clubDetails?.clubManagerSince ?? club.managerSince;
+	const formatManagerSince = (value) => {
+		if (typeof value === "number") return String(value);
+		if (typeof value !== "string") return null;
+
+		const isoDateMatch = value.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+		return isoDateMatch
+			? `${isoDateMatch[3]}/${isoDateMatch[2]}/${isoDateMatch[1]}`
+			: value;
+	};
+	const managerSinceDisplay =
+		club.currentPrem && clubManager !== "N/A"
+			? formatManagerSince(clubManagerSince)
+			: null;
 	const clubInfoItems = [
 		{
 			label: "Nickname",
@@ -150,34 +210,34 @@ export default async function ClubPage({ params }) {
 		},
 		{
 			label: "Manager",
-			value:
-				Array.isArray(club.clubDetails) &&
-				club.clubDetails.length > 0 &&
-				club.clubDetails[0].clubManager
-					? club.clubDetails[0].clubManager
-					: club.manager || "N/A",
+			value: managerSinceDisplay
+				? <ManagerSince manager={clubManager} since={managerSinceDisplay} />
+				: clubManager,
 		},
 	];
 	const stadiumItems = [
 		{
 			label: "Stadium Name",
 			value:
-				Array.isArray(club.stadiumDetails) &&
-				club.stadiumDetails.length > 0 &&
-				club.stadiumDetails[0].stadiumName
-					? club.stadiumDetails[0].stadiumName
+				stadiumDetails?.stadiumName
+					? stadiumDetails.stadiumName
 					: club.stadium,
 		},
+		{ label: "Stadium Capacity", value: capacityValue },
 		{
 			label: "Stadium Opened",
 			value:
-				Array.isArray(club.stadiumDetails) &&
-				club.stadiumDetails.length > 0 &&
-				club.stadiumDetails[0].stadiumOpened
-					? club.stadiumDetails[0].stadiumOpened
+				stadiumDetails?.stadiumOpened
+					? stadiumDetails.stadiumOpened
 					: "N/A",
 		},
-		{ label: "Capacity", value: capacityValue },
+		{
+			label: "Stadium Location",
+			value: stadiumGoogleMapsUrl
+				? "View on Google Maps"
+				: "N/A",
+			href: stadiumGoogleMapsUrl,
+		},
 	];
 	const leaguePerformance =
 		Array.isArray(club.leaguePerformanceDetails) && club.leaguePerformanceDetails.length > 0
@@ -266,11 +326,27 @@ export default async function ClubPage({ params }) {
 							<DisclosureCaret />
 						</summary>
 						<div className="mt-4">
-							<ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+							<ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
 								{stadiumItems.map((item) => (
-									<li key={item.label} className={cardClass}>
-										<p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{item.label}</p>
-										<p className="mt-2 text-base font-semibold leading-snug">{item.value}</p>
+									<li key={item.label}>
+										{item.href ? (
+											<a href={item.href} target="_blank" rel="noopener noreferrer" className={`${cardClass} block h-full transition-colors hover:border-epl-300 hover:bg-epl-50`}>
+												<p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{item.label}</p>
+												<p className="mt-2 inline-flex items-center gap-2 text-base font-semibold leading-snug text-epl-700">
+													{item.value}
+													<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4">
+														<path d="M13 5h6v6" />
+														<path d="M10 14 19 5" />
+														<path d="M19 14v5H5V5h5" />
+													</svg>
+												</p>
+											</a>
+										) : (
+											<div className={`${cardClass} h-full`}>
+												<p className="text-xs font-semibold uppercase tracking-wide text-slate-500">{item.label}</p>
+												<p className="mt-2 text-base font-semibold leading-snug">{item.value}</p>
+											</div>
+										)}
 									</li>
 								))}
 							</ul>
@@ -294,6 +370,11 @@ export default async function ClubPage({ params }) {
 							<ClubFinishesChart seasons={splitSeasonObject} clubName={club.teamName} premierLeagueYears={premierLeagueYears} />
 						</div>
 					</details>
+					{lastUpdated ? (
+						<p className="mt-4 text-center text-xs italic text-slate-500">
+							Page last updated {lastUpdated}
+						</p>
+					) : null}
 				</div>
 			</main>
 			<Footer />
