@@ -70,9 +70,44 @@ export default function Component_ProjectsGrid() {
 
 	return (
 		<div className="w-full">
+			<div className="relative mx-auto mb-8 w-full max-w-sm sm:hidden">
+				<label htmlFor="mobile-project-filter" className="sr-only">
+					Filter projects by status
+				</label>
+				<select
+					id="mobile-project-filter"
+					aria-controls="projects-grid"
+					value={selectedStatus}
+					onChange={(event) => setSelectedStatus(event.target.value)}
+					className="min-h-12 w-full appearance-none rounded-full border border-slate-700 bg-slate-900/70 py-3 pl-5 pr-12 text-xxs-plus font-semibold uppercase tracking-em-18 text-slate-200 outline-none transition-colors focus:border-slate-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-200"
+				>
+					{projectFilters.map((filter) => {
+						const projectCount = sortedProjects.filter(
+							(project) => getProjectStatus(project) === filter.value,
+						).length;
+
+						return (
+							<option key={filter.value} value={filter.value}>
+								{filter.label} ({projectCount})
+							</option>
+						);
+					})}
+				</select>
+				<svg
+					aria-hidden="true"
+					viewBox="0 0 16 16"
+					fill="none"
+					stroke="currentColor"
+					strokeWidth="1.5"
+					className="pointer-events-none absolute top-1/2 right-5 size-4 -translate-y-1/2 text-slate-300"
+				>
+					<path d="m4 6 4 4 4-4" />
+				</svg>
+			</div>
+
 			<div
 				aria-label="Filter projects by status"
-				className="mb-8 flex flex-wrap justify-center gap-2"
+				className="mb-8 hidden flex-wrap justify-center gap-2 sm:flex"
 				role="group"
 			>
 				{projectFilters.map((filter) => {
@@ -110,7 +145,7 @@ export default function Component_ProjectsGrid() {
 						className={`group relative flex h-full flex-col overflow-hidden rounded-[1.4rem] border border-slate-800 bg-linear-to-br from-slate-950/95 via-slate-950/88 to-slate-900/90 transition duration-300 hover:-translate-y-1 hover:border-slate-600/80 hover:bg-slate-900/95 sm:row-span-3 sm:grid sm:min-h-88 sm:grid-cols-1 sm:grid-rows-subgrid sm:gap-y-0 ${project.projectStatus.archived ? "opacity-50" : ""}`}
 					>
 						<div className="h-1 w-full bg-linear-to-r from-white/0 via-white/10 to-white/0" />
-						<div className="flex flex-col items-center justify-center gap-6 pt-5 sm:row-start-2 sm:p-6 sm:pb-4 xl:p-7 xl:pb-5">
+						<div className="flex flex-col items-center justify-center gap-6 pt-5 pb-5 sm:row-start-2 sm:p-6 sm:pb-4 xl:p-7 xl:pb-5">
 							<div className="flex w-full flex-col items-center gap-5 px-5 text-center sm:px-0 sm:py-10">
 								<div className={`project-icon flex h-16 w-16 xl:size-32 shrink-0 items-center justify-center rounded-[1.4rem] border border-slate-800 bg-slate-900/80 transition duration-300 group-hover:border-slate-700 sm:h-20 sm:w-20 ${project.projectsCard?.iconColour ?? project.color}`}>
 									<project.icon
